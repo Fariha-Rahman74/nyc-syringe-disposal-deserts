@@ -1,0 +1,353 @@
+gispropnum,signname,borough,park_name,collection_logs,ground_syringes,kiosk_syringes,total_syringes,pct_ground,site_name,days_hours,nearest_dropoff_ft,nearest_dropoff_miles,dropoffs_within_0_25_mi,dropoffs_within_0_5_mi,is_disposal_desert
+M037,Highbridge Park,Manhattan,Highbridge Park,1238,51217,0,51217,100.0,Hope Center for HIV & Nursing Care,Friday 9am-12pm,548.8702157395822,0.10395269237492089,3,5,False
+X045,St. Mary's Park,Bronx,St. Mary's Park,620,32373,0,32373,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",1342.6460396498899,0.254289022660964,0,3,False
+X001,Aqueduct Walk,Bronx,Aqueduct Walk,372,24495,0,24495,100.0,University Nursing Home,9am-5pm,50.365754878809646,0.009538968727047282,2,3,False
+M058,Marcus Garvey Park,Manhattan,Marcus Garvey Park,464,14027,0,14027,100.0,Henry J. Carter Skilled Nursing Facility,9am-5pm,439.2407401346265,0.08318953411640653,3,4,False
+X010A,Walter Gladwin Park,Bronx,Walter Gladwin Park,252,11093,0,11093,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,148.4561842940542,0.0281167015708436,2,4,False
+M111,James Weldon Johnson Playground,Manhattan,James Weldon Johnson Playground,396,10414,0,10414,100.0,Harlem United - El Faro,Monday-Friday 9am-5pm; Saturday-Sunday 9am-1pm,494.63129633006974,0.0936801697594829,1,2,False
+X044,St. James Park,Bronx,St. James Park,293,9933,0,9933,100.0,University Nursing Home,9am-5pm,704.6724782489453,0.13346069663805782,2,3,False
+X042,Rose Hill Park,Bronx,Rose Hill Park,226,7030,0,7030,100.0,CFH POTS Medical Clinic,"Monday, Tuesday, Thursday 9am-5pm",1355.8050371927595,0.2567812570440832,0,1,False
+M105,Sara D. Roosevelt Park,Manhattan,Sara D. Roosevelt Park,250,6044,0,6044,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,805.9136750885382,0.15263516573646557,2,2,False
+M099,J. Hood Wright Park,Manhattan,J. Hood Wright Park,300,5750,0,5750,100.0,Fort Washington Park Pedestrian Ramp,24/7,332.35801466570337,0.06294659368668624,1,4,False
+X017,Richman (Echo) Park,Bronx,Richman (Echo) Park,137,5492,0,5492,100.0,Acacia Network: Casa Promesa,9am-5pm,938.880122987945,0.1778182051113532,1,4,False
+M098,Washington Square Park,Manhattan,Washington Square Park,178,4314,0,4314,100.0,VillageCare Rehabilitation and Nursing Center,24/7,1618.5754679321906,0.3065483840780664,0,1,False
+X040,Poe Park,Bronx,Poe Park,221,3516,0,3516,100.0,University Nursing Home,9am-5pm,1845.60760881283,0.3495468956084905,0,3,False
+M029,Fort Tryon Park,Manhattan,Fort Tryon Park,89,3283,0,3283,100.0,Washington Heights Corner Project,"Monday, Tuesday, Friday 9am-5pm; Wednesday 10AM-5PM; Thursday 9AM-7PM",2979.7301141707812,0.564342824653557,0,0,True
+X148H2,Fairmount Playground,Bronx,Fairmount Playground,174,3066,0,3066,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,1192.2933828850976,0.22581314069793515,1,2,False
+X018,Echo Triangle,Bronx,Echo Triangle,103,2672,0,2672,100.0,CFH Susan's Place Medical Clinic,Monday-Wednesday 9,1059.5767421514354,0.2006774132862567,1,2,False
+X155,Patterson Playground,Bronx,Patterson Playground,217,2525,0,2525,100.0,Lincoln Medical & Mental Health Center,24/7,440.0575255598112,0.08334422832572182,3,3,False
+B228,Dr. Green Playground,Brooklyn,Dr. Green Playground,3,2035,0,2035,100.0,CFH Brownsville Medical Clinic,Wednesday and Friday 9am-5pm,3288.406354712702,0.6228042338471027,0,0,True
+M039,Harlem River Park,Manhattan,Harlem River Park,71,1811,0,1811,100.0,Greater Harlem Nursing Home Company,7am-7pm,939.7190708850316,0.1779770967585287,1,11,False
+X200,Clark Playground,Bronx,Clark Playground,156,1482,0,1482,100.0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,"Call for mobile unit locations and hours, changes daily",1097.5250454693762,0.20786459194495763,2,3,False
+M166,Harlem Art Park,Manhattan,Harlem Art Park,69,1417,0,1417,100.0,Henry J. Carter Skilled Nursing Facility,9am-5pm,874.0785261512495,0.16554517540743363,3,4,False
+X030,Macombs Dam Park,Bronx,Macombs Dam Park,75,1162,0,1162,100.0,Lincoln Medical & Mental Health Center,24/7,3332.052772130653,0.6310706007823207,0,0,True
+X113,Hunts Point Playground,Bronx,Hunts Point Playground,79,1076,0,1076,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,1308.6775254055167,0.24785559193286302,1,1,False
+X148F4,Park,Bronx,Park,1,1009,0,1009,100.0,Acacia Network: Casa Promesa,9am-5pm,723.5997533113705,0.1370454078241232,1,4,False
+X260,Julio Carballo Fields,Bronx,Julio Carballo Fields,83,882,0,882,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,161.0320103445263,0.030498486807675435,1,1,False
+X043,Ryan Triangle,Bronx,Ryan Triangle,87,872,0,872,100.0,BOOM!Health Harm Reduction Center,24/7,255.17375308286063,0.04832836232629936,2,3,False
+M230,Poor Richard's Playground,Manhattan,Poor Richard's Playground,68,806,0,806,100.0,Harlem United - El Faro,Monday-Friday 9am-5pm; Saturday-Sunday 9am-1pm,2012.3139993108798,0.3811200756270606,0,2,False
+M095,Broadway Malls,Manhattan,Broadway Malls,23,760,0,760,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,2100.5469629185527,0.39783086418911984,0,1,False
+M054,Mitchel Square,Manhattan,Mitchel Square,103,756,0,756,100.0,New York Presbyterian Hospital Columbia Presbyterian Center,24/7,423.5798824158609,0.08022346257876153,2,2,False
+X217,Willis Playground,Bronx,Willis Playground,114,706,0,706,100.0,BOOM!Health Harm Reduction Center,24/7,1723.7467999573607,0.32646719696162135,0,3,False
+M285,Dr. Ronald E. McNair Playground,Manhattan,Dr. Ronald E. McNair Playground,34,705,0,705,100.0,Northern Manhattan Nursing Home Inc,Monday-Friday 10am-3pm,614.7402356101908,0.11642807492617249,2,5,False
+M009,Bennett Park,Manhattan,Bennett Park,114,691,0,691,100.0,Washington Heights Corner Project,"Monday, Tuesday, Friday 9am-5pm; Wednesday 10AM-5PM; Thursday 9AM-7PM",1668.8222469270647,0.31606481949376225,0,2,False
+M086,Stuyvesant Square,Manhattan,Stuyvesant Square,121,667,0,667,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,373.91001664497963,0.07081629103124615,1,2,False
+X258,Cleopatra Playground,Bronx,Cleopatra Playground,70,663,0,663,100.0,Acacia Network: Casa Promesa,9am-5pm,211.055471454866,0.039972627169482196,1,3,False
+M240,Audubon Playground,Manhattan,Audubon Playground,76,661,0,661,100.0,Incarnation Childrens Center,Monday-Friday 9am-5pm,684.8712449285551,0.1297104630546506,2,3,False
+M028,Fort Washington Park,Manhattan,Fort Washington Park,44,611,0,611,100.0,Fort Washington Park Pedestrian Ramp,24/7,423.6154436795264,0.08023019766657696,2,4,False
+X174,Webster Playground,Bronx,Webster Playground,86,592,0,592,100.0,St. Barnabas Rehabilitation & Contributing Care Center,Monday-Friday 8am-4pm,1941.1226695402856,0.3676368692311147,0,2,False
+M031,Amelia Gorman Park,Manhattan,Amelia Gorman Park,54,587,0,587,100.0,Washington Heights Corner Project,"Monday, Tuesday, Friday 9am-5pm; Wednesday 10AM-5PM; Thursday 9AM-7PM",2250.319137134572,0.4261968062754871,0,1,False
+M019,Coleman Playground,Manhattan,Coleman Playground,31,523,0,523,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,1131.5671147652704,0.2143119535540285,1,2,False
+X005,Bryan Park,Bronx,Bryan Park,38,522,0,522,100.0,University Nursing Home,9am-5pm,2319.183748293638,0.4392393462677345,0,2,False
+M088,Tompkins Square Park,Manhattan,Tompkins Square Park,65,495,0,495,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,1711.40587160707,0.32412989992558144,0,1,False
+X295,Half-Nelson Playground,Bronx,Half-Nelson Playground,41,474,0,474,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,80.97644643208596,0.015336448187895068,1,3,False
+X010,Crotona Park,Bronx,Crotona Park,114,466,0,466,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,1182.290434105467,0.22391864282300514,1,4,False
+X039,Pelham Bay Park,Bronx,Pelham Bay Park,18,451,0,451,100.0,Kings Harbor Multicare Center,Last Friday of Every Month 12pm-1pm,931.3665987915155,0.17639518916505975,2,3,False
+X106,Evelina Antonetty Playground,Bronx,Evelina Antonetty Playground,73,442,0,442,100.0,BOOM!Health Harm Reduction Center,24/7,917.0589374490147,0.17368540481988914,2,4,False
+X145,La Finca del Sur Community Garden,Bronx,La Finca del Sur Community Garden,13,421,0,421,100.0,BOOM!Health Harm Reduction Center,24/7,1603.0425413581393,0.30360654192389,0,3,False
+X102,Ciccarone Park,Bronx,Ciccarone Park,68,399,0,399,100.0,St. Barnabas Hospital,Monday-Friday 8am-4pm,1455.621349714674,0.2756858616883852,0,2,False
+M042,Inwood Hill Park,Manhattan,Inwood Hill Park,34,367,0,367,100.0,New York Presbyterian Hospital - Allen Hospital,Monday-Friday 8am-8pm,985.7427264742396,0.18669369819587872,1,2,False
+M095A,Broadway Malls,Manhattan,Broadway Malls,16,362,0,362,100.0,New York Presbyterian Hospital Columbia Presbyterian Center,24/7,362.616283861229,0.06867732648886914,2,2,False
+M014,Jackie Robinson Park,Manhattan,Jackie Robinson Park,41,345,0,345,100.0,Harlem Hospital Center,Monday-Thursday 6am-3pm,3349.999179754101,0.634469541620095,0,0,True
+M208A,Alice Kornegay Triangle,Manhattan,Alice Kornegay Triangle,38,340,0,340,100.0,Northern Manhattan Nursing Home Inc,Monday-Friday 10am-3pm,941.2070598113941,0.17825891284306705,1,3,False
+M056,Morningside Park,Manhattan,Morningside Park,20,339,0,339,100.0,St. Lukes Hospital,Monday-Sunday 7am-7pm,426.30530260442447,0.08073964064477736,3,4,False
+M055,Montefiore Square,Manhattan,Montefiore Square,27,324,0,324,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,2533.453914738706,0.47982081718536096,0,1,False
+X182,Millbrook Playground,Bronx,Millbrook Playground,74,311,0,311,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",934.2016752678916,0.17693213546740372,2,2,False
+X002,Bronx Park,Bronx,Bronx Park,25,290,0,290,100.0,CFH POTS Medical Clinic,"Monday, Tuesday, Thursday 9am-5pm",799.0293164863831,0.15133130994060287,1,2,False
+M033,Hamilton Fish Park,Manhattan,Hamilton Fish Park,14,287,0,287,100.0,New East Side Nursing Home,Monday 7am-8am,856.9607972497244,0.1623031812972963,1,2,False
+X092,Van Cortlandt Park,Bronx,Van Cortlandt Park,25,273,0,273,100.0,North Central Bronx Hospital,24/7,884.5341622421774,0.1675254095155639,2,4,False
+X255,Bill Rainey Park,Bronx,Bill Rainey Park,50,241,0,241,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,587.5658922304631,0.11128141898304225,1,2,False
+X194,Captain Rivera Playground,Bronx,Captain Rivera Playground,63,240,0,240,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,2137.252255488191,0.40478262414549077,0,1,False
+M082,Seward Park,Manhattan,Seward Park,31,239,0,239,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,227.1615249772901,0.04302301609418373,1,3,False
+X047,Franz Sigel Park,Bronx,Franz Sigel Park,31,232,0,232,100.0,Lincoln Medical & Mental Health Center,24/7,1531.2448278228426,0.2900084901179626,0,3,False
+X023,Graham Triangle,Bronx,Graham Triangle,28,230,0,230,100.0,BOOM!Health Harm Reduction Center,24/7,1834.9823809347968,0.3475345418437115,0,2,False
+X148D,Walton Slope,Bronx,Walton Slope,5,219,0,219,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,514.0108104617711,0.09735053228442635,1,4,False
+M004,Allen Street Malls,Manhattan,Allen Street Malls,11,217,0,217,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,551.5520594819038,0.10446061732611815,2,3,False
+M067,Sophie Irene Loeb,Manhattan,Sophie Irene Loeb,22,211,0,211,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,593.8817427298692,0.11247760278974796,1,2,False
+M399,Bella Abzug Park,Manhattan,Bella Abzug Park,1,200,0,200,100.0,Positive Health Project,Call for mobbile unit locations and hours,2103.9145903377084,0.39846867241244477,0,1,False
+X305,Concrete Plant Park,Bronx,Concrete Plant Park,18,196,0,196,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,2600.6148150382055,0.4925406846663268,0,1,False
+X284,Printers Park,Bronx,Printers Park,24,193,0,193,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,2338.1381018509114,0.442829185956612,0,2,False
+X033,Mosholu Parkway,Bronx,Mosholu Parkway,17,192,0,192,100.0,North Central Bronx Hospital,24/7,675.5832299218505,0.12795136930338077,2,3,False
+X029,Lyons Square Playground,Bronx,Lyons Square Playground,35,188,0,188,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,1996.7670782608416,0.37817558300394727,0,1,False
+X008,Claremont Park,Bronx,Claremont Park,27,179,0,179,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,521.9833179663846,0.09886047688757284,2,3,False
+X148E,Peace Park,Bronx,Peace Park,21,176,0,176,100.0,Acacia Network: Casa Promesa,9am-5pm,460.14876317627557,0.0871493869652037,1,3,False
+X081,Mount Eden Malls,Bronx,Mount Eden Malls,5,173,0,173,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,169.09731928398833,0.0320260074401493,1,4,False
+X022,Benjamin Gladstone Square,Bronx,Benjamin Gladstone Square,21,168,0,168,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,2834.329951543784,0.5368049150651106,0,0,True
+X009,Monsignor Raul Del Valle Square,Bronx,Monsignor Raul Del Valle Square,20,166,0,166,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,1374.1038569396999,0.26024694260221587,0,2,False
+X148D1,Morris Mesa,Bronx,Morris Mesa,23,160,0,160,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,639.403979014249,0.12109923844966837,1,4,False
+M064,Lillian D Wald Playground,Manhattan,Lillian D Wald Playground,4,156,0,156,100.0,New East Side Nursing Home,Monday 7am-8am,1781.8392127048376,0.33746954786076466,0,2,False
+X228,I-Am-Park,Bronx,I-Am-Park,17,153,0,153,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",2104.856832376797,0.3986471273440903,0,1,False
+X148C3,Inwood Park,Bronx,Inwood Park,17,147,0,147,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,1097.5712359685501,0.20787334014555875,2,3,False
+M108T,East River Walk,Manhattan,East River Walk,32,141,0,141,100.0,New York Presbyterian Hospital New York Weill Cornell Center,Monday-Friday 7am-9pm,428.89916667012346,0.08123090277843248,3,3,False
+X001A,Aqueduct Walk,Bronx,Aqueduct Walk,7,128,0,128,100.0,CFH Susan's Place Medical Clinic,Monday-Wednesday 9,950.1325500478441,0.17994934659997047,2,4,False
+Q506,Gateway Park,Queens,Gateway Park,13,121,0,121,100.0,Jamaica Hospital Medical Center,Monday-Friday 9am-5pm,1474.2886622675765,0.27922133755067735,0,1,False
+M072,Riverside Park,Manhattan,Riverside Park,26,117,0,117,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,2413.994612289964,0.4571959492973417,0,1,False
+M208D,Harlem River Park,Manhattan,Harlem River Park,20,112,0,112,100.0,Northern Manhattan Nursing Home Inc,Monday-Friday 10am-3pm,1119.1471452762983,0.21195968660535952,2,3,False
+M194,Alfred E. Smith Playground,Manhattan,Alfred E. Smith Playground,13,111,0,111,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,1016.8688356861801,0.19258879463753412,1,3,False
+M208E,Crack Is Wack Playground,Manhattan,Crack Is Wack Playground,9,110,0,110,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",589.2983309314158,0.1116095323733742,1,3,False
+B008,Betsy Head Park,Brooklyn,Betsy Head Park,2,107,0,107,100.0,Schulman and Schachna Institute for Nursing and Rehabilitation,Monday-Friday 9am-5pm,2300.110681061672,0.435627022928347,0,2,False
+M107,Wards Island Park,Manhattan,Wards Island Park,30,105,0,105,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,2103.3737471734025,0.3983662399949626,0,2,False
+M304,West 186th Street Basketball Court,Manhattan,West 186th Street Basketball Court,3,105,0,105,100.0,Washington Heights Corner Project,"Monday, Tuesday, Friday 9am-5pm; Wednesday 10AM-5PM; Thursday 9AM-7PM",1187.3417564209124,0.22487533265547582,1,1,False
+X037,O'Brien Oval,Bronx,O'Brien Oval,7,105,0,105,100.0,Acacia Network: Casa Promesa,9am-5pm,882.4058081914505,0.1671223121574717,1,4,False
+X148C4,Townsend Walk,Bronx,Townsend Walk,1,103,0,103,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,948.6308289745468,0.17966492973002782,1,4,False
+B361,Boerum Park,Brooklyn,Boerum Park,1,99,0,99,100.0,Hopkins Center for Rehabilitation and Healthcare,9am-5pm,1015.2859937426584,0.19228901396641257,1,2,False
+X014,Horseshoe Playground,Bronx,Horseshoe Playground,12,98,0,98,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,1316.2821850173202,0.24929586837449247,1,1,False
+X233,Fountain Of Youth Playground,Bronx,Fountain Of Youth Playground,31,97,0,97,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,2664.187959383273,0.5045810529134988,0,0,True
+X307,Barretto Point Park,Bronx,Barretto Point Park,11,97,0,97,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,3907.92524496772,0.7401373570014621,0,0,True
+M206,Tanahey Playground,Manhattan,Tanahey Playground,11,96,0,96,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,1410.4393629107237,0.2671286672179401,0,2,False
+M022,De Witt Clinton Park,Manhattan,De Witt Clinton Park,26,93,0,93,100.0,St. Lukes - Roosevelt Hospital,Monday-Sunday 7am-7pm,1756.657478725243,0.3327002800615991,0,1,False
+X257,Mount Hope Playground,Bronx,Mount Hope Playground,11,91,0,91,100.0,CFH Susan's Place Medical Clinic,Monday-Wednesday 9,98.78053277656328,0.018708434237985468,1,3,False
+M104,Randall's Island Park,Manhattan,Randall's Island Park,17,80,0,80,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",1193.35290956318,0.22601380862939016,1,2,False
+M124,First Park,Manhattan,First Park,19,79,0,79,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,2598.753574952355,0.4921881770743097,0,1,False
+M234,Wright Brothers Playground,Manhattan,Wright Brothers Playground,3,78,0,78,100.0,New York Presbyterian Hospital Columbia Presbyterian Center,24/7,3313.043577963585,0.6274703746143153,0,0,True
+X116,Rev J Polite Playground,Bronx,Rev J Polite Playground,12,78,0,78,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,2270.7883071383735,0.4300735430186313,0,2,False
+X148E1,Park,Bronx,Park,1,76,0,76,100.0,Acacia Network: Casa Promesa,9am-5pm,708.0994077229801,0.13410973631117049,1,3,False
+X190,Tiffany Playground,Bronx,Tiffany Playground,11,75,0,75,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,1976.8348912023496,0.37440054757620256,0,1,False
+X077,Featherbed Triangle,Bronx,Featherbed Triangle,12,74,0,74,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,292.57053781355785,0.05541108670711323,1,2,False
+X053,O'Neill Triangle,Bronx,O'Neill Triangle,34,74,0,74,100.0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,"Call for mobile unit locations and hours, changes daily",3219.20817313659,0.6096985176395057,0,0,True
+X238,Saw Mill Playground,Bronx,Saw Mill Playground,26,72,0,72,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",1982.6875753428667,0.37550901048160357,0,1,False
+M047,Thomas Jefferson Park,Manhattan,Thomas Jefferson Park,15,70,0,70,100.0,Harlem United - El Faro,Monday-Friday 9am-5pm; Saturday-Sunday 9am-1pm,1795.145180733273,0.3399896175631199,0,1,False
+X243,Estella Diggs Park,Bronx,Estella Diggs Park,26,69,0,69,100.0,Bronx Lebanon Special Care Center,9am-4pm,1021.7063840467747,0.1935049969785558,1,1,False
+Q127,Marconi Park,Queens,Marconi Park,7,68,0,68,100.0,AIDS Center of Queens County,Monday-Friday 9am-5pm,3611.5397411254175,0.6840037388495109,0,0,True
+M122,Captain Jacob Joseph Playground,Manhattan,Captain Jacob Joseph Playground,17,65,0,65,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,858.223486841339,0.1625423270532839,1,3,False
+X063,Martin Luther King Triangle,Bronx,Martin Luther King Triangle,10,64,0,64,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",3371.3638229863495,0.6385158755655965,0,0,True
+X148A2,Plimpton Playground,Bronx,Plimpton Playground,8,62,0,62,100.0,Hope Center for HIV & Nursing Care,Friday 9am-12pm,836.8011578061485,0.158485067766316,2,2,False
+X148A4,Park,Bronx,Park,3,62,0,62,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,614.8995243289864,0.11645824324412622,2,2,False
+B223PB,Rodney Park North,Brooklyn,Rodney Park North,2,61,0,61,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,3171.0526677221856,0.6005781567655655,0,0,True
+B124,William Sheridan Playground,Brooklyn,William Sheridan Playground,2,61,0,61,100.0,New East Side Nursing Home,Monday 7am-8am,5027.01380694794,0.9520859482855947,0,0,True
+M223,Jacob H. Schiff Playground,Manhattan,Jacob H. Schiff Playground,2,61,0,61,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,2247.433504503105,0.42565028494376983,0,1,False
+B126,Red Hook Recreation Area,Brooklyn,Red Hook Recreation Area,12,60,0,60,100.0,Turning Point Red Hook,24/7,942.6388282050822,0.17853008109944737,1,1,False
+X148C1,Featherbenches,Bronx,Featherbenches,8,57,0,57,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,1106.1523237918834,0.2094985461727052,2,3,False
+M183,Peter Minuit Playground,Manhattan,Peter Minuit Playground,12,55,0,55,100.0,Terence Cardinal Cooke Health Care Center,"Monday, Wednesday, Friday 8am-2pm",970.8233239326423,0.18386805377512166,1,2,False
+M208G,Harlem River Park,Manhattan,Harlem River Park,1,54,0,54,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",308.4051780860285,0.05841007160720237,1,2,False
+M178,Catherine Slip Malls,Manhattan,Catherine Slip Malls,8,53,0,53,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,1420.1057706933389,0.2689594262676778,0,1,False
+M026,Dyckman House Museum,Manhattan,Dyckman House Museum,4,53,0,53,100.0,New York Presbyterian Hospital - Allen Hospital,Monday-Friday 8am-8pm,3368.2238791792183,0.6379211892384883,0,0,True
+M080,Schiff Mall,Manhattan,Schiff Mall,4,51,0,51,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,1000.1290738464553,0.1894183851981923,1,3,False
+M148,White Playground,Manhattan,White Playground,8,50,0,50,100.0,Terence Cardinal Cooke Health Care Center,"Monday, Wednesday, Friday 8am-2pm",1521.6649102927058,0.288194111797861,0,2,False
+M358,First Street Garden,Manhattan,First Street Garden,10,47,0,47,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,2842.8161303284455,0.5384121458955389,0,0,True
+M071,Riverside Park,Manhattan,Riverside Park,19,46,0,46,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,1334.7365551214052,0.25279101422753886,0,4,False
+M292,Sunshine Playground,Manhattan,Sunshine Playground,6,45,0,45,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,1354.47227531578,0.25652884002192805,0,2,False
+M108F,Triboro Plaza,Manhattan,Triboro Plaza,5,45,0,45,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",134.49736039668355,0.025472984923614307,1,4,False
+B168,Continental Army Plaza,Brooklyn,Continental Army Plaza,4,44,0,44,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,3740.2232813966593,0.70837562147664,0,0,True
+X154,Melrose Playground,Bronx,Melrose Playground,14,44,0,44,100.0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,"Call for mobile unit locations and hours, changes daily",1256.6888401613892,0.23800925003056614,1,3,False
+X164,Dawson Playground,Bronx,Dawson Playground,6,43,0,43,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,288.7840821263922,0.05469395494818034,1,2,False
+X216,Abigail Playground,Bronx,Abigail Playground,8,43,0,43,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,1739.3501086929075,0.32942236907062644,0,1,False
+M011,Chelsea Park,Manhattan,Chelsea Park,29,42,0,42,100.0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,Monday-Friday 10am-9pm; Saturday 10am-5pm,1496.8017167568564,0.2834851736281925,0,2,False
+M108J,Park,Manhattan,Park,1,42,0,42,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",1946.611074015661,0.36867633977569336,0,1,False
+M241,Nathan Straus Playground,Manhattan,Nathan Straus Playground,7,41,0,41,100.0,New East Side Nursing Home,Monday 7am-8am,768.9811037452567,0.14564036055781376,1,2,False
+M300,Sherman Creek,Manhattan,Sherman Creek,16,41,0,41,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,3509.6228324928693,0.6647012940327404,0,0,True
+X026,Hines Park,Bronx,Hines Park,8,41,0,41,100.0,Bronx Lebanon Special Care Center,9am-4pm,1023.3399089436341,0.19381437669387008,1,1,False
+X290,Longfellow Playground,Bronx,Longfellow Playground,4,40,0,40,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,3150.614334116569,0.5967072602493502,0,0,True
+M010,Central Park,Manhattan,Central Park,21,39,0,39,100.0,Terence Cardinal Cooke Health Care Center,"Monday, Wednesday, Friday 8am-2pm",167.31853631111971,0.031689116725590855,2,6,False
+M140,Recreational Area,Manhattan,Recreational Area,2,37,0,37,100.0,New York Presbyterian Hospital Columbia Presbyterian Center,24/7,3361.3317984221653,0.6366158709132889,0,0,True
+R046,Franklin D. Roosevelt Boardwalk and Beach,Staten Island,Franklin D. Roosevelt Boardwalk and Beach,12,36,0,36,100.0,Staten Island University Hospital-North,Monday-Friday 8am-8pm,2948.552791733847,0.558438028737471,0,0,True
+M193,Abraham Lincoln Playground,Manhattan,Abraham Lincoln Playground,7,36,0,36,100.0,Greater Harlem Nursing Home Company,7am-7pm,878.3390583197657,0.16635209437874351,2,2,False
+X247,Fox Park,Bronx,Fox Park,8,34,0,34,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,1899.9931740422055,0.359847192053448,0,2,False
+X114,Goble Playground,Bronx,Goble Playground,8,33,0,33,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,1048.0141240658425,0.19848752349731866,1,3,False
+Q067A,General Hart Playground,Queens,General Hart Playground,3,33,0,33,100.0,Regal Heights Rehabilitation and Healthcare Center,8am-3pm,861.177581545768,0.1631018146866985,1,1,False
+B096,Sgt. William Dougherty Playground,Brooklyn,Sgt. William Dougherty Playground,9,33,0,33,100.0,CFH Peter Jay Sharp Center for Opportunity,"Monday, Tuesday & Thursday 9",6106.1500892100385,1.1564678199261436,0,0,True
+X287,Ogden Plimpton Playground,Bronx,Ogden Plimpton Playground,6,32,0,32,100.0,Hope Center for HIV & Nursing Care,Friday 9am-12pm,583.8279395954366,0.11057347340822664,1,2,False
+M221,Gutenberg Playground,Manhattan,Gutenberg Playground,8,32,0,32,100.0,St. Lukes - Roosevelt Hospital,Monday-Sunday 7am-7pm,2386.8704880759888,0.45205880455984637,0,1,False
+X148C5,Jennie Jerome Playground,Bronx,Jennie Jerome Playground,10,32,0,32,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,940.7701171088474,0.17817615854334232,1,4,False
+M065,Luther Gulick Park,Manhattan,Luther Gulick Park,9,32,0,32,100.0,New East Side Nursing Home,Monday 7am-8am,283.8640740135834,0.05376213522984534,1,2,False
+X111,Cedar Playground,Bronx,Cedar Playground,3,32,0,32,100.0,CFH Susan's Place Medical Clinic,Monday-Wednesday 9,2449.6260613037234,0.4639443297923719,0,1,False
+M132,Little Flower Playground,Manhattan,Little Flower Playground,7,31,0,31,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,1277.1511775442707,0.24188469271671795,1,3,False
+X273,Rock Garden Park,Bronx,Rock Garden Park,11,31,0,31,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,4148.993058755876,0.7857941399158855,0,0,True
+M052,Madison Square Park,Manhattan,Madison Square Park,18,31,0,31,100.0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,Monday-Friday 10am-9pm; Saturday 10am-5pm,2441.4022115698835,0.4623867824942961,0,2,False
+M079,St. Catherine's Park,Manhattan,St. Catherine's Park,2,31,0,31,100.0,New York Presbyterian Hospital New York Weill Cornell Center,Monday-Friday 7am-9pm,1228.3169134138982,0.23263577905566254,1,3,False
+X148C,Park,Bronx,Park,1,30,0,30,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,1002.1175842383769,0.18979499701484412,1,3,False
+M144,John V. Lindsay East River Park,Manhattan,John V. Lindsay East River Park,5,29,0,29,100.0,New East Side Nursing Home,Monday 7am-8am,1940.7707460772024,0.3675702170600762,0,2,False
+X269,Cpl Fischer Park,Bronx,Cpl Fischer Park,5,29,0,29,100.0,Hope Center for HIV & Nursing Care,Friday 9am-12pm,1059.3664344621848,0.20063758228450468,1,2,False
+X139,Gouverneur Morris Triangle,Bronx,Gouverneur Morris Triangle,13,29,0,29,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",363.8964973914534,0.06891979117262376,2,2,False
+X179,Al Quiñones Playground,Bronx,Al Quiñones Playground,4,29,0,29,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,1807.003722393626,0.3422355534836413,0,1,False
+X148H,Admiral Farragut Playground,Bronx,Admiral Farragut Playground,1,27,0,27,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,780.1738699827974,0.1477602026482571,2,2,False
+M353,Riverside Park South,Manhattan,Riverside Park South,5,27,0,27,100.0,St. Lukes - Roosevelt Hospital,Monday-Sunday 7am-7pm,2173.3600111711426,0.4116212142369588,0,1,False
+X004,Bronx River Parkway,Bronx,Bronx River Parkway,3,27,0,27,100.0,Montefiore Medical Center - North Division,24/7,256.5519414368558,0.04858938284788936,2,3,False
+B025,Cooper Park,Brooklyn,Cooper Park,1,27,0,27,100.0,CFH Peter Jay Sharp Center for Opportunity,"Monday, Tuesday & Thursday 9",3323.7085553784555,0.6294902567004651,0,0,True
+X064,Bryant Triangle,Bronx,Bryant Triangle,5,26,0,26,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,3535.5669611513213,0.6696149547635079,0,0,True
+M235,Sol Lain Plgd,Manhattan,Sol Lain Plgd,6,25,0,25,100.0,New East Side Nursing Home,Monday 7am-8am,966.9307284198655,0.18313081977648968,1,2,False
+M005,The Battery,Manhattan,The Battery,7,25,0,25,100.0,DTH Pharmacy/ Downtown Pharmacy,Monday-Friday 7,3152.4508691605197,0.597055088856159,0,0,True
+M196,Playground One,Manhattan,Playground One,2,24,0,24,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,617.3159003185025,0.1169158902118376,1,3,False
+M016,Cooper Triangle,Manhattan,Cooper Triangle,6,23,0,23,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,1994.08679523554,0.3776679536430947,0,1,False
+X348,River Avenue Parks,Bronx,River Avenue Parks,5,23,0,23,100.0,Lincoln Medical & Mental Health Center,24/7,2972.265758753739,0.5629291209760869,0,0,True
+X263,Quarry Ballfields,Bronx,Quarry Ballfields,3,22,0,22,100.0,St. Barnabas Hospital,Monday-Friday 8am-4pm,634.5129623194939,0.12017290953020718,2,4,False
+M091,Bennett Rest,Manhattan,Bennett Rest,5,22,0,22,100.0,Fort Washington Park Pedestrian Ramp,24/7,2577.1811721662953,0.488102494728465,0,1,False
+M043,Isham Park,Manhattan,Isham Park,13,21,0,21,100.0,New York Presbyterian Hospital - Allen Hospital,Monday-Friday 8am-8pm,1560.5260734778499,0.2955541805829261,0,2,False
+B141,City Line Park,Brooklyn,City Line Park,5,20,0,20,100.0,Linden Center for Nursing and Rehabilitation,11am-4pm,5750.696248308429,1.0891470167250812,0,0,True
+X003,Pelham Parkway,Bronx,Pelham Parkway,15,19,0,19,100.0,Morningside House Nursing Home Company,9am-5pm,63.77483692999746,0.012078567600378308,5,6,False
+X336,Hunts Point Riverside Park,Bronx,Hunts Point Riverside Park,11,19,0,19,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,2014.3152475409481,0.38149909991305836,0,1,False
+M187,Marx Brothers Playground,Manhattan,Marx Brothers Playground,2,19,0,19,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,286.8713788841954,0.054331700546249126,1,1,False
+M204,Moore Playground,Manhattan,Moore Playground,2,19,0,19,100.0,Northern Manhattan Nursing Home Inc,Monday-Friday 10am-3pm,1623.887969931864,0.3075545397598227,0,5,False
+M215,Cherry Tree Park,Manhattan,Cherry Tree Park,5,19,0,19,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,810.6956874730561,0.1535408499002,1,2,False
+X202,Marble Hill Playground,Bronx,Marble Hill Playground,3,18,0,18,100.0,Manhattanville Health Care Center,10am-4pm,1143.8900245536727,0.21664583798365014,1,3,False
+X162,Parkside Playground,Bronx,Parkside Playground,11,18,0,18,100.0,Pelham Parkway Nursing Home,9am-3pm,3962.7071654088927,0.7505127207213812,0,0,True
+X158,Sedgwick Playground,Bronx,Sedgwick Playground,4,17,0,17,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,879.6812015011833,0.16660628816310288,2,2,False
+B418,Valentino Pier,Brooklyn,Valentino Pier,2,17,0,17,100.0,Turning Point Red Hook,24/7,4002.342267882264,0.7580193689170954,0,0,True
+M125C,West 4th Street Courts,Manhattan,West 4th Street Courts,4,17,0,17,100.0,VillageCare Rehabilitation and Nursing Center,24/7,1221.452342615964,0.2313356709499932,1,1,False
+R016,Great Kills Park,Staten Island,Great Kills Park,4,17,0,17,100.0,Staten Island University Hospital-North,Monday-Friday 8am-8pm,8129.301626509466,1.5396404595661868,0,0,True
+Q015,Forest Park,Queens,Forest Park,14,17,0,17,100.0,Triangle Pharmacy,Monday-Friday 9am-8pm; Saturday 9am-6pm; Sunday 11am-3pm,2312.032908005054,0.4378850204555027,0,1,False
+X015,Joseph Rodman Drake Park & Enslaved African Burial Ground,Bronx,Joseph Rodman Drake Park & Enslaved African Burial Ground,3,17,0,17,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,2907.812634854215,0.5507220899345104,0,0,True
+X306,Garrison Park,Bronx,Garrison Park,1,17,0,17,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,2282.0993983164803,0.432215795135697,0,1,False
+X103,People's Park,Bronx,People's Park,6,16,0,16,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",1545.4794199848243,0.29270443560318643,0,3,False
+X147A,Starlight Park,Bronx,Starlight Park,3,16,0,16,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,4417.394141181875,0.836627678254143,0,0,True
+M247,St. James Triangle,Manhattan,St. James Triangle,1,15,0,15,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,729.6794866774673,0.13819687247679305,1,2,False
+X001B,Barnhill Square,Bronx,Barnhill Square,1,15,0,15,100.0,"Jewish Home Lifecare, Harry and Jeanette Weinber Campus",Monday-Friday 10am-2pm,668.7956722109594,0.12666584700965142,2,3,False
+B223PA,Rodney Park Center,Brooklyn,Rodney Park Center,4,14,0,14,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,2932.6649472888776,0.5554289672895601,0,0,True
+M186,Brigadier General Charles Young Playground,Manhattan,Brigadier General Charles Young Playground,4,14,0,14,100.0,Greater Harlem Nursing Home Company,7am-7pm,1411.4064801861994,0.2673118333685984,0,3,False
+X032,Railroad Park,Bronx,Railroad Park,3,14,0,14,100.0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,"Call for mobile unit locations and hours, changes daily",3132.696938813348,0.5933138141691947,0,0,True
+M156,McKenna Square,Manhattan,McKenna Square,5,13,0,13,100.0,New York Presbyterian Hospital Columbia Presbyterian Center,24/7,991.3776534286956,0.18776091920998023,1,2,False
+M155,Courtney Callender Playground,Manhattan,Courtney Callender Playground,3,13,0,13,100.0,Harlem Hospital Center,Monday-Thursday 6am-3pm,1515.506627728326,0.2870277704030921,0,5,False
+X146,Flynn Playground,Bronx,Flynn Playground,4,13,0,13,100.0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,"Call for mobile unit locations and hours, changes daily",2495.4898707121915,0.47263065733185444,0,1,False
+X085,Slattery Playground,Bronx,Slattery Playground,4,13,0,13,100.0,St. Barnabas Rehabilitation & Contributing Care Center,Monday-Friday 8am-4pm,2064.7059041158254,0.3910427848704215,0,2,False
+B156,Powell Playground,Brooklyn,Powell Playground,1,12,0,12,100.0,CFH Brownsville Medical Clinic,Wednesday and Friday 9am-5pm,3237.771173374773,0.6132142373815858,0,0,True
+Q402,Latimer Playground,Queens,Latimer Playground,1,12,0,12,100.0,AIDS Center of Queens County,Monday-Friday 9am-5pm,4153.240452266278,0.786598570504977,0,0,True
+M321,Lower East Side Playground,Manhattan,Lower East Side Playground,3,11,0,11,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,931.4690971346511,0.17641460173004755,1,1,False
+B107,Lion's Pride Playground,Brooklyn,Lion's Pride Playground,3,11,0,11,100.0,Brookdale Hospital Medical Center,Monday-Sunday 11am-1pm,4328.995221914809,0.8198854586959865,0,0,True
+X265,Galileo Playground,Bronx,Galileo Playground,2,11,0,11,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,1250.1261343730312,0.2367663133282256,1,3,False
+B223PD,Rodney Playground Center,Brooklyn,Rodney Playground Center,3,11,0,11,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,3674.0521723839365,0.6958432144666546,0,0,True
+X021,Drew Playground,Bronx,Drew Playground,3,11,0,11,100.0,Bronx Lebanon Special Care Center,9am-4pm,497.7845694756157,0.09427738058250297,1,1,False
+X034,Rev. T. Wendell Foster Park and Recreation Center,Bronx,Rev. T. Wendell Foster Park and Recreation Center,1,11,0,11,100.0,Hope Center for HIV & Nursing Care,Friday 9am-12pm,2977.518647633267,0.5639239862941794,0,0,True
+X038,Washington's Walk,Bronx,Washington's Walk,4,11,0,11,100.0,Kings Terrace Health Care Center,Monday-Friday 9am-5pm,1519.0735771132775,0.2877033289987268,0,4,False
+M165,Baruch Playground,Manhattan,Baruch Playground,5,11,0,11,100.0,New East Side Nursing Home,Monday 7am-8am,1423.8389627744427,0.26966647022243234,0,1,False
+X131,Lozada Playground,Bronx,Lozada Playground,4,11,0,11,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",2462.8035572130802,0.4664400676539925,0,1,False
+X058,Keltch Park,Bronx,Keltch Park,4,11,0,11,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,2012.6742281389554,0.3811883007838931,0,3,False
+M295,Mercer Playground,Manhattan,Mercer Playground,2,10,0,10,100.0,VillageCare Rehabilitation and Nursing Center,24/7,2212.2355230032813,0.41898400056880325,0,1,False
+M273,Wagner Houses Pool,Manhattan,Wagner Houses Pool,2,10,0,10,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",429.7512177931504,0.08139227609718758,1,4,False
+M236,Samuel Seabury Playground,Manhattan,Samuel Seabury Playground,4,10,0,10,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,1439.2904606380334,0.27259289027235484,0,1,False
+M214,Blake Hobbs Playground,Manhattan,Blake Hobbs Playground,4,10,0,10,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,1137.0791265394816,0.21535589517793213,1,2,False
+B012,Brower Park,Brooklyn,Brower Park,1,10,0,10,100.0,Interfaith Medical Center,24/7,2065.118253509496,0.3911208813464954,0,1,False
+R003,Barrett Park,Staten Island,Barrett Park,1,10,0,10,100.0,Richmond University Medical Center,Monday-Friday 8am-4pm,4341.061868393743,0.8221708084079058,0,0,True
+X211,Stebbins Playground,Bronx,Stebbins Playground,1,10,0,10,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,727.6276211762803,0.1378082615864167,1,1,False
+M077,St. Nicholas Park,Manhattan,St. Nicholas Park,6,10,0,10,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,1371.1239152565843,0.2596825597076864,0,3,False
+M127,Bushman Steps,Manhattan,Bushman Steps,1,10,0,10,100.0,New York Presbyterian Hospital Columbia Presbyterian Center,24/7,3224.3211181986153,0.6106668784467074,0,0,True
+M060C,Park Avenue Malls,Manhattan,Park Avenue Malls,3,10,0,10,100.0,Memorial Hospital for Cancer and Allied Diseases,Monday-Friday 9am-3pm,210.45405757878623,0.03985872302628527,1,3,False
+X248,Barretto Park,Bronx,Barretto Park,3,10,0,10,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,1457.7356609631445,0.276086299424838,0,1,False
+M089,Union Square Park,Manhattan,Union Square Park,6,9,0,9,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,1747.8542993418844,0.33103301123899326,0,1,False
+M027,Downing Street Playground,Manhattan,Downing Street Playground,3,9,0,9,100.0,VillageCare Rehabilitation and Nursing Center,24/7,568.1613560217069,0.10760631742835357,1,1,False
+M270,Dry Dock Playground,Manhattan,Dry Dock Playground,7,8,0,8,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,3334.4488049010056,0.6315243948676147,0,0,True
+B114,Msgr. McGolrick Park,Brooklyn,Msgr. McGolrick Park,4,8,0,8,100.0,CFH Peter Jay Sharp Center for Opportunity,"Monday, Tuesday & Thursday 9",6776.1635630162555,1.2833643111773212,0,0,True
+M076,St. Vartan Park,Manhattan,St. Vartan Park,2,8,0,8,100.0,NYU Hospital for Joint Diseases,Monday-Friday 8am-7pm; Saturday 9am-5pm,1199.1657180797117,0.22711471933327873,1,1,False
+Q066F,Hoyt Playground,Queens,Hoyt Playground,4,7,0,7,100.0,New York Center for Rehabilitation and Nursing,Monday-Friday 8am-5pm,2018.6497932956786,0.38232003660903,0,2,False
+R065,Richmond Parkway,Staten Island,Richmond Parkway,2,7,0,7,100.0,Eger Health Care Center of Staten Island,Monday-Friday 9am-5pm,1352.1819463090899,0.25609506558884276,0,3,False
+Q465,Socrates Sculpture Park,Queens,Socrates Sculpture Park,1,7,0,7,100.0,Coler-Goldwater Specialty Hospital and Nursing Facility,Monday-Friday 9am-5pm,1266.7827298060377,0.2399209715541738,1,1,False
+X274,Mount Hope Garden,Bronx,Mount Hope Garden,1,7,0,7,100.0,CFH Susan's Place Medical Clinic,Monday-Wednesday 9,1430.2425606941904,0.2708792728587482,0,2,False
+X187,Givan Square,Bronx,Givan Square,7,7,0,7,100.0,Eastchester Rehabilitation and Healthcare Center,Monday-Friday 9am-5pm,721.0605027895834,0.13656448916469383,1,2,False
+M160,Fred Samuel Playground,Manhattan,Fred Samuel Playground,4,7,0,7,100.0,Greater Harlem Nursing Home Company,7am-7pm,801.675771877334,0.15183253255252538,2,2,False
+M003,Annunciation Playground,Manhattan,Annunciation Playground,3,7,0,7,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,1640.4854406871566,0.3106980001301433,0,1,False
+B223OC,Rodney Park South,Brooklyn,Rodney Park South,2,7,0,7,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,2586.524523055086,0.48987206876043293,0,1,False
+M108T01,East River Esplanade,Manhattan,East River Esplanade,2,6,0,6,100.0,CFH Wards Island Medical Clinic,"Monday, Tuesday, Wednesday & Friday 9am-5pm",630.6723165777739,0.11944551450336627,2,3,False
+Q066D,Triborough Bridge Playground D,Queens,Triborough Bridge Playground D,1,6,0,6,100.0,New York Center for Rehabilitation and Nursing,Monday-Friday 8am-5pm,920.048968426635,0.17425169856565056,1,2,False
+M249,Penn South Playground,Manhattan,Penn South Playground,7,6,0,6,100.0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,Monday-Friday 10am-9pm; Saturday 10am-5pm,1143.848694637553,0.2166380103480214,1,1,False
+R020,Egbert Triangle,Staten Island,Egbert Triangle,3,6,0,6,100.0,Coney Island Hospital - Staten Island,Monday-Friday 9am-5pm,3153.0917742709103,0.5971764723997937,0,0,True
+X272,Ranaqua Playground,Bronx,Ranaqua Playground,1,6,0,6,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",2373.9453060243973,0.4496108534137116,0,1,False
+B214,Linden Park,Brooklyn,Linden Park,1,6,0,6,100.0,Linden Center for Nursing and Rehabilitation,11am-4pm,1935.5839810677628,0.3665878752022278,0,1,False
+X267,Eae J Mitchell Park,Bronx,Eae J Mitchell Park,6,6,0,6,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,3985.650398096681,0.7548580299425532,0,0,True
+M208C,Harlem River Park,Manhattan,Harlem River Park,1,6,0,6,100.0,Northern Manhattan Nursing Home Inc,Monday-Friday 10am-3pm,1475.3651273788778,0.27942521351872684,0,3,False
+M205,Playground One Twenty Five CXXV,Manhattan,Playground One Twenty Five CXXV,1,6,0,6,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,1126.3265062043004,0.21331941405384477,1,2,False
+M081,Carl Schurz Park,Manhattan,Carl Schurz Park,2,6,0,6,100.0,Coler-Goldwater Specialty Hospital and Nursing Facility,Monday-Friday 9am-5pm,1168.1695515120582,0.2212442332409201,1,1,False
+M191,Father Demo Square,Manhattan,Father Demo Square,1,5,0,5,100.0,VillageCare Rehabilitation and Nursing Center,24/7,767.3399105516941,0.14532952851357842,1,1,False
+B149A,Elton Playground,Brooklyn,Elton Playground,1,5,0,5,100.0,Linden Center for Nursing and Rehabilitation,11am-4pm,702.5781952441965,0.13306405212958267,1,1,False
+X070,Heath Triangle,Bronx,Heath Triangle,1,5,0,5,100.0,Kings Terrace Health Care Center,Monday-Friday 9am-5pm,1132.0405634677486,0.21440162186889178,1,4,False
+M154,Mathews-Palmer Playground,Manhattan,Mathews-Palmer Playground,9,5,0,5,100.0,Positive Health Project,Call for mobbile unit locations and hours,2471.0601845863916,0.46800382283833175,0,1,False
+B103,Cypress Hills Playground,Brooklyn,Cypress Hills Playground,3,5,0,5,100.0,Linden Center for Nursing and Rehabilitation,11am-4pm,3267.718377792409,0.6188860564000774,0,0,True
+M243,Eugene McCabe Field,Manhattan,Eugene McCabe Field,1,5,0,5,100.0,Henry J. Carter Skilled Nursing Facility,9am-5pm,167.5127589037914,0.03172590130753625,2,4,False
+B017,Bushwick Playground,Brooklyn,Bushwick Playground,2,5,0,5,100.0,CFH Bushwick Medical Clinic,Tuesday and Thursday 8,4019.4139396131623,0.7612526400782504,0,0,True
+X087,Zimmerman Playground,Bronx,Zimmerman Playground,5,5,0,5,100.0,Pelham Parkway Nursing Home,9am-3pm,3692.176173064478,0.6992757903531208,0,0,True
+M170,Petrosino Square,Manhattan,Petrosino Square,1,5,0,5,100.0,Lower East Side Harm Reduction Center,Monday-Saturday 9am-5pm,2751.0432416701833,0.5210309169829893,0,0,True
+B225,St. Andrew's Playground,Brooklyn,St. Andrew's Playground,3,5,0,5,100.0,Interfaith Medical Center,24/7,1114.5577353406416,0.21109048017815182,1,1,False
+X119,Alexander's Alley,Bronx,Alexander's Alley,1,4,0,4,100.0,BOOM!Health Harm Reduction Center,24/7,1605.994090484741,0.30416554744029184,0,3,False
+M289,East River Esplanade,Manhattan,East River Esplanade,3,4,0,4,100.0,NYU Hospital for Joint Diseases,Monday-Friday 8am-7pm; Saturday 9am-5pm,1470.3650074701454,0.27847822111176995,0,1,False
+X169,Agnes Haywood Playground,Bronx,Agnes Haywood Playground,1,4,0,4,100.0,Bronx Park Rehabilitation & Nursing Center,10am-2pm,2093.171751530223,0.396434043850421,0,1,False
+X168,Nelson Playground,Bronx,Nelson Playground,1,4,0,4,100.0,Hope Center for HIV & Nursing Care,Friday 9am-12pm,2805.6327143773287,0.5313698322684335,0,0,True
+X344,Mill Pond Park,Bronx,Mill Pond Park,1,4,0,4,100.0,Lincoln Medical & Mental Health Center,24/7,2280.612218720269,0.4319341323333843,0,2,False
+M213,Mae Grant Playground,Manhattan,Mae Grant Playground,2,4,0,4,100.0,Terence Cardinal Cooke Health Care Center,"Monday, Wednesday, Friday 8am-2pm",540.1497145889349,0.1023010823085104,1,1,False
+M369,Pier 42,Manhattan,Pier 42,3,4,0,4,100.0,New East Side Nursing Home,Monday 7am-8am,2389.5933618414365,0.4525745003487569,0,2,False
+R031,Wolfe's Pond Park,Staten Island,Wolfe's Pond Park,3,4,0,4,100.0,Staten Island University Hospital-South,Monday-Sunday 8am-8pm,800.3680290484028,0.15158485398643992,1,1,False
+M259,McKinley Playground,Manhattan,McKinley Playground,1,4,0,4,100.0,New East Side Nursing Home,Monday 7am-8am,2646.509728582806,0.5012329031406829,0,0,True
+X242,Youth Village,Bronx,Youth Village,2,4,0,4,100.0,Bronx Lebanon Special Care Center,9am-4pm,1022.8381738742363,0.19371935111254476,1,1,False
+X148B,Park,Bronx,Park,1,4,0,4,100.0,CFH Nelson Medical Clinic,Tuesday and Thursday 9am-5pm,521.2989569289323,0.09873086305472202,1,3,False
+B227,P.S. 125 Playground,Brooklyn,P.S. 125 Playground,2,4,0,4,100.0,Schulman and Schachna Institute for Nursing and Rehabilitation,Monday-Friday 9am-5pm,3618.6335684499554,0.6853472667518855,0,0,True
+M017,Corlears Hook Park,Manhattan,Corlears Hook Park,1,4,0,4,100.0,New East Side Nursing Home,Monday 7am-8am,1884.104766075019,0.35683802387784447,0,1,False
+B057,Marine Park,Brooklyn,Marine Park,2,3,0,3,100.0,Sheepshead Nursing & Rehabilitation Center,First Thursday of the Month 10am-11am,441.1011765887257,0.08354188950544048,1,2,False
+M263,Bellevue South Park,Manhattan,Bellevue South Park,1,3,0,3,100.0,NYU Hospital for Joint Diseases,Monday-Friday 8am-7pm; Saturday 9am-5pm,886.8651756267028,0.16796688932323917,1,2,False
+M239,P.S. 155 Playground,Manhattan,P.S. 155 Playground,2,3,0,3,100.0,Harlem United - El Faro,Monday-Friday 9am-5pm; Saturday-Sunday 9am-1pm,1299.0868392684865,0.24603917410388002,1,4,False
+M203A,Trygve Lie Plaza,Manhattan,Trygve Lie Plaza,2,3,0,3,100.0,NYU Hospital for Joint Diseases,Monday-Friday 8am-7pm; Saturday 9am-5pm,2732.849008479278,0.5175850394847117,0,0,True
+X078,Franklin Triangle,Bronx,Franklin Triangle,2,3,0,3,100.0,Bronx Lebanon Special Care Center,9am-4pm,1838.8847088339783,0.3482736190973444,0,1,False
+B223PE,Blue Playground,Brooklyn,Blue Playground,1,3,0,3,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,3935.0009795518804,0.745265337036341,0,0,True
+X150J,Bailey Playground,Bronx,Bailey Playground,2,3,0,3,100.0,Kingsbridge Heights Rehabilitation and Care Center,Friday 9am-11pm,658.5666276232108,0.12472852795894145,1,3,False
+B145,Thomas Greene Playground,Brooklyn,Thomas Greene Playground,2,3,0,3,100.0,New York City AIDS Housing Network,Monday and Thursday 1pm-4pm; Tuesday 12,1353.362147171997,0.2563185884795449,0,2,False
+X137,Jerome Park,Bronx,Jerome Park,1,3,0,3,100.0,Kingsbridge Heights Rehabilitation and Care Center,Friday 9am-11pm,1729.9537057900855,0.32764274730872833,0,3,False
+M161,McCaffrey Playground,Manhattan,McCaffrey Playground,7,3,0,3,100.0,Positive Health Project,Call for mobbile unit locations and hours,1653.9429719625132,0.3132467749929002,0,1,False
+X028,Joyce Kilmer Park,Bronx,Joyce Kilmer Park,1,3,0,3,100.0,Lincoln Medical & Mental Health Center,24/7,3733.6204731951125,0.7071250896202864,0,0,True
+M199,Monsignor Kett Playground,Manhattan,Monsignor Kett Playground,1,3,0,3,100.0,New York Presbyterian Hospital - Allen Hospital,Monday-Friday 8am-8pm,4345.871089700803,0.8230816457766673,0,0,True
+R141,Graniteville Swamp Park,Staten Island,Graniteville Swamp Park,1,3,0,3,100.0,Coney Island Hospital - Staten Island,Monday-Friday 9am-5pm,4529.375852741393,0.8578363357464759,0,0,True
+X353,Yolanda García Park,Bronx,Yolanda García Park,3,3,0,3,100.0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,"Call for mobile unit locations and hours, changes daily",2674.03098699255,0.506445262687983,0,0,True
+B102,Crispus Attucks Playground,Brooklyn,Crispus Attucks Playground,1,2,0,2,100.0,Center for Nursing & Rehabilitation,8am-4pm,2243.4988992258413,0.42490509455034875,0,1,False
+M228,Henry M. Jackson Playground,Manhattan,Henry M. Jackson Playground,1,2,0,2,100.0,New East Side Nursing Home,Monday 7am-8am,1118.2597820077872,0.21179162538026272,1,2,False
+M288,Ramon Aponte Park,Manhattan,Ramon Aponte Park,6,2,0,2,100.0,Positive Health Project,Call for mobbile unit locations and hours,2674.164925919114,0.5064706299089231,0,0,True
+B052,Leif Ericson Park,Brooklyn,Leif Ericson Park,1,2,0,2,100.0,Norwegian Christian Home and Health Center,Monday-Friday 8am-4pm,2599.398695699494,0.49231035903399506,0,1,False
+B062,Memorial Gore,Brooklyn,Memorial Gore,2,2,0,2,100.0,CFH Peter Jay Sharp Center for Opportunity,"Monday, Tuesday & Thursday 9",4529.862537754422,0.8579285109383376,0,0,True
+X207,Pontiac Playground,Bronx,Pontiac Playground,1,2,0,2,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,3210.3341503696256,0.6080178315093988,0,0,True
+X256,Pelham Bay Little League,Bronx,Pelham Bay Little League,2,2,0,2,100.0,New York Westchester Square Medical Center,Monday-Friday 9am-3pm,2401.5418511188664,0.4548374718028156,0,2,False
+X157,Mazzei Playground,Bronx,Mazzei Playground,2,2,0,2,100.0,Pelham Parkway Nursing Home,9am-3pm,497.0920991601764,0.09414623090154857,1,2,False
+X052,Triangle,Bronx,Triangle,1,2,0,2,100.0,Bronx Lebanon Special Care Center,9am-4pm,3145.992380612743,0.595831890267565,0,0,True
+M113,Joseph C. Sauer Park,Manhattan,Joseph C. Sauer Park,1,2,0,2,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,1857.0405772763029,0.3517122305447543,0,1,False
+X148A3,Bridge Playground,Bronx,Bridge Playground,1,2,0,2,100.0,Hope Center for HIV & Nursing Care,Friday 9am-12pm,588.3189429296658,0.11142404222152762,2,2,False
+B286,Bartlett Playground,Brooklyn,Bartlett Playground,2,2,0,2,100.0,Woodhull Medical & Mental Health Center,24/7,991.3041683968933,0.1877470015903207,1,1,False
+X148C7,Jerome Playground South,Bronx,Jerome Playground South,1,2,0,2,100.0,Bronx Lebanon Hospital Center - Concourse Division,Monday-Friday 7am-10am and 10,797.7519004332852,0.15108937508206158,1,4,False
+X073,Young Park,Bronx,Young Park,2,2,0,2,100.0,New York Westchester Square Medical Center,Monday-Friday 9am-3pm,6156.938274042557,1.1660867943262418,0,0,True
+X031,McKinley Square,Bronx,McKinley Square,1,2,0,2,100.0,Bronx Lebanon Special Care Center,9am-4pm,936.3420591491805,0.1773375112024963,1,1,False
+M171,Cherry Clinton Playground,Manhattan,Cherry Clinton Playground,1,2,0,2,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,1904.6153244382378,0.36072259932542383,0,2,False
+M108P,Sutton Parks,Manhattan,Sutton Parks,1,2,0,2,100.0,New York Presbyterian Hospital New York Weill Cornell Center,Monday-Friday 7am-9pm,3159.866368068187,0.5984595394068536,0,0,True
+X013,Devoe Park,Bronx,Devoe Park,2,2,0,2,100.0,University Nursing Home,9am-5pm,684.5670752028888,0.12965285515206226,1,3,False
+M108G,Playground 103 CIII,Manhattan,Playground 103 CIII,2,2,0,2,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,1663.0707129356283,0.314975513813566,0,1,False
+M123,Peretz Square,Manhattan,Peretz Square,1,2,0,2,100.0,New East Side Nursing Home,Monday 7am-8am,2451.8861056229566,0.46437236848919633,0,2,False
+M066,Dr. Gertrude B. Kelly Playground,Manhattan,Dr. Gertrude B. Kelly Playground,4,2,0,2,100.0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,Monday-Friday 10am-9pm; Saturday 10am-5pm,3098.2636364364917,0.5867923553856992,0,0,True
+M207,Father Fagan Park,Manhattan,Father Fagan Park,1,2,0,2,100.0,VillageCare Rehabilitation and Nursing Center,24/7,757.6271669462031,0.1434899937398112,1,1,False
+M294,Ruppert Park,Manhattan,Ruppert Park,1,2,0,2,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,1925.180248265775,0.36461747126245736,0,1,False
+M258,East River Playground,Manhattan,East River Playground,2,2,0,2,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,2315.2480332932696,0.43849394569948286,0,1,False
+X291,Walton Park,Bronx,Walton Park,1,1,0,1,100.0,CFH Susan's Place Medical Clinic,Monday-Wednesday 9,2123.4292294711954,0.402164626793787,0,1,False
+B077,Coffey Park,Brooklyn,Coffey Park,1,1,0,1,100.0,Turning Point Red Hook,24/7,1260.5135240541938,0.23873362197996095,1,1,False
+B058,McCarren Park,Brooklyn,McCarren Park,1,1,0,1,100.0,CFH Peter Jay Sharp Center for Opportunity,"Monday, Tuesday & Thursday 9",6908.451520684123,1.3084188486144173,0,0,True
+X288,West Farms Rapids,Bronx,West Farms Rapids,1,1,0,1,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,4406.733820249245,0.8346086780775085,0,0,True
+B117,Lindsay Triangle,Brooklyn,Lindsay Triangle,1,1,0,1,100.0,Woodhull Medical & Mental Health Center,24/7,2276.5615760490423,0.43116696516080344,0,1,False
+M257,Clement Clarke Moore Park,Manhattan,Clement Clarke Moore Park,5,1,0,1,100.0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,Monday-Friday 10am-9pm; Saturday 10am-5pm,2738.814877099791,0.5187149388446574,0,0,True
+X369,Watson Houses Playground,Bronx,Watson Houses Playground,1,1,0,1,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,4101.72207677702,0.7768413024198902,0,0,True
+M280,Tramway Plaza,Manhattan,Tramway Plaza,1,1,0,1,100.0,Memorial Hospital for Cancer and Allied Diseases,Monday-Friday 9am-3pm,2733.3814299821,0.5176858768905492,0,0,True
+M279,Duarte Square,Manhattan,Duarte Square,1,1,0,1,100.0,VillageCare Rehabilitation and Nursing Center,24/7,2131.9907723853535,0.4037861311335897,0,1,False
+M217,Howard Bennett Playground,Manhattan,Howard Bennett Playground,1,1,0,1,100.0,Harlem Hospital Center,Monday-Thursday 6am-3pm,289.5431796609255,0.05483772342062983,2,2,False
+M281,Clinton Community Garden,Manhattan,Clinton Community Garden,3,1,0,1,100.0,St. Lukes - Roosevelt Hospital,Monday-Sunday 7am-7pm,2818.006436842889,0.5337133403111533,0,0,True
+M226,Augustus St. Gaudens Playground,Manhattan,Augustus St. Gaudens Playground,1,1,0,1,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,1373.6058421745831,0.26015262162397407,0,2,False
+Q362,Playground Ninety,Queens,Playground Ninety,1,1,0,1,100.0,Elmhurst Care Center,8am-6pm,4313.447153834745,0.8169407488323381,0,0,True
+M069,Vesuvio Playground,Manhattan,Vesuvio Playground,1,1,0,1,100.0,VillageCare Rehabilitation and Nursing Center,24/7,1218.7214840174724,0.23081846288209706,1,1,False
+X123,Noble Playground,Bronx,Noble Playground,1,1,0,1,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,6210.184737098414,1.1761713517231844,0,0,True
+R150,Graniteville Quarry Park,Staten Island,Graniteville Quarry Park,1,1,0,1,100.0,Coney Island Hospital - Staten Island,Monday-Friday 9am-5pm,396.7621705034481,0.0751443504741379,1,1,False
+M203C,Dag Hammarskjold Plaza,Manhattan,Dag Hammarskjold Plaza,1,1,0,1,100.0,NYU Hospital for Joint Diseases,Monday-Friday 8am-7pm; Saturday 9am-5pm,4171.649877912494,0.7900852041500935,0,0,True
+Q471,Hunter's Point South Park,Queens,Hunter's Point South Park,1,1,0,1,100.0,NYU Hospital for Joint Diseases,Monday-Friday 8am-7pm; Saturday 9am-5pm,3163.6502452381546,0.5991761828102565,0,0,True
+M386,Imagination Playground,Manhattan,Imagination Playground,1,1,0,1,100.0,DTH Pharmacy/ Downtown Pharmacy,Monday-Friday 7,1417.7148794904315,0.26850660596409687,0,1,False
+Q226,Hallets Cove Playground,Queens,Hallets Cove Playground,1,1,0,1,100.0,Coler-Goldwater Specialty Hospital and Nursing Facility,Monday-Friday 9am-5pm,1537.814594691875,0.29125276414618845,0,2,False
+M198,"Martin Luther King, Jr. Playground",Manhattan,"Martin Luther King, Jr. Playground",1,1,0,1,100.0,Terence Cardinal Cooke Health Care Center,"Monday, Wednesday, Friday 8am-2pm",2186.429117816864,0.41409642382895157,0,2,False
+M227,Peter's Field,Manhattan,Peter's Field,1,1,0,1,100.0,New York Eye and Ear Infirmary of Montefiore,Monday-Friday 9am-1pm,1620.3855478910523,0.3068912022520932,0,2,False
+M189,Roosevelt Triangle,Manhattan,Roosevelt Triangle,1,1,0,1,100.0,St. Marys Center Inc ADHC,Monday-Friday 8am-4pm,1178.654134793093,0.2232299497714191,1,1,False
+M192,Stanley Isaacs Playground,Manhattan,Stanley Isaacs Playground,1,1,0,1,100.0,Metropolitan Hospital Center,Monday-Friday 9am-3pm,577.3758948560813,0.1093514952378942,1,1,False
+X093,Van Nest Park,Bronx,Van Nest Park,1,1,0,1,100.0,New York Westchester Square Medical Center,Monday-Friday 9am-3pm,4758.998326111234,0.9013254405513701,0,0,True
+X051,University Woods,Bronx,University Woods,1,1,0,1,100.0,CFH Susan's Place Medical Clinic,Monday-Wednesday 9,3206.4986476903014,0.6072914105474055,0,0,True
+M125D,Minetta Triangle,Manhattan,Minetta Triangle,1,1,0,1,100.0,VillageCare Rehabilitation and Nursing Center,24/7,773.9954964849435,0.1465900561524514,1,1,False
+X056,Park,Bronx,Park,1,1,0,1,100.0,Bronx Lebanon Special Care Center,9am-4pm,2550.3446466536266,0.48301981944197475,0,1,False
+M120A,William F. Passannante Ballfield,Manhattan,William F. Passannante Ballfield,1,1,0,1,100.0,VillageCare Rehabilitation and Nursing Center,24/7,534.3629197542763,0.1012050984383099,1,1,False
+X219,Arcilla Playground,Bronx,Arcilla Playground,1,1,0,1,100.0,Bronx Lebanon Special Care Center,9am-4pm,3080.258547488895,0.5833823006607756,0,0,True
+X178,Matthews Muliner Playground,Bronx,Matthews Muliner Playground,1,1,0,1,100.0,Morningside House Nursing Home Company,9am-5pm,3457.211337091949,0.6547748744492328,0,0,True
+M108N,Peter Detmold Park,Manhattan,Peter Detmold Park,1,1,0,1,100.0,NYU Hospital for Joint Diseases,Monday-Friday 8am-7pm; Saturday 9am-5pm,4864.705478295183,0.9213457345256028,0,0,True
+X148J2,Boone Slope,Bronx,Boone Slope,1,1,0,1,100.0,VIP Community Services - Health Services Department,Monday-Friday 7am-4pm,4178.940344390419,0.7914659743163673,0,0,True
+M053,Theodore Roosevelt Park,Manhattan,Theodore Roosevelt Park,1,1,0,1,100.0,Memorial Hospital for Cancer and Allied Diseases,Monday-Friday 9am-3pm,4472.208412044381,0.8470091689477993,0,0,True
+M045,John Jay Park,Manhattan,John Jay Park,1,1,0,1,100.0,Hospital for Speical Surgery- Ambulatory Care,Monday-Friday 8am-4pm,1174.4531665074453,0.2224343118385313,1,3,False
+M038,James J Walker Park,Manhattan,James J Walker Park,1,1,0,1,100.0,VillageCare Rehabilitation and Nursing Center,24/7,403.6668901528292,0.07645206252894492,1,1,False
+X164A,Wishing Well Garden,Bronx,Wishing Well Garden,1,1,0,1,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,324.1966005443707,0.061400871315221726,1,2,False
+B223R,Jaime Campiz Playground,Brooklyn,Jaime Campiz Playground,1,1,0,1,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,4717.497104588843,0.893465360717584,0,0,True
+X214,Magenta Playground,Bronx,Magenta Playground,1,1,0,1,100.0,Montefiore Hospital,24/7,3900.063284318218,0.7386483493026927,0,0,True
+B132,Gilbert Ramirez Park,Brooklyn,Gilbert Ramirez Park,1,1,0,1,100.0,CFH Peter Jay Sharp Center for Opportunity,"Monday, Tuesday & Thursday 9",1529.6495335636716,0.28970635105372566,0,1,False
+X196,Haffen Park,Bronx,Haffen Park,1,1,0,1,100.0,Workmens Circle Multicare Center,Wednesdays 9am-11am,179.32565625697845,0.03396319247291259,2,3,False
+X264,Field Of Dreams Court,Bronx,Field Of Dreams Court,1,1,0,1,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,2909.688497452579,0.5510773669417763,0,0,True
+M277,Hell's Kitchen Park,Manhattan,Hell's Kitchen Park,2,0,0,0,0.0,St. Lukes - Roosevelt Hospital,Monday-Sunday 7am-7pm,2819.9495615831597,0.534081356360447,0,0,True
+M402,Chelsea Green,Manhattan,Chelsea Green,3,0,0,0,0.0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,Monday-Friday 10am-9pm; Saturday 10am-5pm,2382.5109782025092,0.4512331398110813,0,1,False
+M007,Bowling Green,Manhattan,Bowling Green,1,0,0,0,0.0,DTH Pharmacy/ Downtown Pharmacy,Monday-Friday 7,2660.485858534845,0.5038798974497812,0,0,True

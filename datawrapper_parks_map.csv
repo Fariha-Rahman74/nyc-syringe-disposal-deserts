@@ -1,0 +1,353 @@
+gispropnum,park_name,borough,ground_syringes,disposal_status,nearest_dropoff_miles,dropoffs_within_0_5_mi,nearest_dropoff_site,latitude,longitude
+M037,Highbridge Park,Manhattan,51217,Covered (Within 0.5 mi),0.1,5,Hope Center for HIV & Nursing Care,40.846897,-73.930428
+X045,St. Mary's Park,Bronx,32373,Covered (Within 0.5 mi),0.25,3,CFH Jackson Medical Clinic,40.811352,-73.912484
+X001,Aqueduct Walk,Bronx,24495,Covered (Within 0.5 mi),0.01,3,University Nursing Home,40.863533,-73.903397
+M058,Marcus Garvey Park,Manhattan,14027,Covered (Within 0.5 mi),0.08,4,Henry J. Carter Skilled Nursing Facility,40.804486,-73.943669
+X010A,Walter Gladwin Park,Bronx,11093,Covered (Within 0.5 mi),0.03,4,VIP Community Services - Health Services Department,40.845668,-73.894985
+M111,James Weldon Johnson Playground,Manhattan,10414,Covered (Within 0.5 mi),0.09,2,Harlem United - El Faro,40.797168,-73.941828
+X044,St. James Park,Bronx,9933,Covered (Within 0.5 mi),0.13,3,University Nursing Home,40.865196,-73.897768
+X042,Rose Hill Park,Bronx,7030,Covered (Within 0.5 mi),0.26,1,CFH POTS Medical Clinic,40.86247,-73.889952
+M105,Sara D. Roosevelt Park,Manhattan,6044,Covered (Within 0.5 mi),0.15,2,Lower East Side Harm Reduction Center,40.721706,-73.991551
+M099,J. Hood Wright Park,Manhattan,5750,Covered (Within 0.5 mi),0.06,4,Fort Washington Park Pedestrian Ramp,40.846449,-73.941355
+X017,Richman (Echo) Park,Bronx,5492,Covered (Within 0.5 mi),0.18,4,Acacia Network: Casa Promesa,40.849462,-73.901638
+M098,Washington Square Park,Manhattan,4314,Covered (Within 0.5 mi),0.31,1,VillageCare Rehabilitation and Nursing Center,40.73089,-73.997604
+X040,Poe Park,Bronx,3516,Covered (Within 0.5 mi),0.35,3,University Nursing Home,40.864788,-73.894615
+M029,Fort Tryon Park,Manhattan,3283,Disposal Desert (More than 0.5 mi),0.56,0,Washington Heights Corner Project,40.861963,-73.932269
+X148H2,Fairmount Playground,Bronx,3066,Covered (Within 0.5 mi),0.23,2,VIP Community Services - Health Services Department,40.842799,-73.889619
+X018,Echo Triangle,Bronx,2672,Covered (Within 0.5 mi),0.2,2,CFH Susan's Place Medical Clinic,40.849864,-73.906123
+X155,Patterson Playground,Bronx,2525,Covered (Within 0.5 mi),0.08,3,Lincoln Medical & Mental Health Center,40.815869,-73.922056
+B228,Dr. Green Playground,Brooklyn,2035,Disposal Desert (More than 0.5 mi),0.62,0,CFH Brownsville Medical Clinic,40.667155,-73.906863
+M039,Harlem River Park,Manhattan,1811,Covered (Within 0.5 mi),0.18,11,Greater Harlem Nursing Home Company,40.836266,-73.934792
+X200,Clark Playground,Bronx,1482,Covered (Within 0.5 mi),0.21,3,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,40.813769,-73.921412
+M166,Harlem Art Park,Manhattan,1417,Covered (Within 0.5 mi),0.17,4,Henry J. Carter Skilled Nursing Facility,40.801036,-73.938799
+X030,Macombs Dam Park,Bronx,1162,Disposal Desert (More than 0.5 mi),0.63,0,Lincoln Medical & Mental Health Center,40.827454,-73.928446
+X113,Hunts Point Playground,Bronx,1076,Covered (Within 0.5 mi),0.25,1,CFH Living Room Medical Clinic,40.814193,-73.885988
+X148F4,Park,Bronx,1009,Covered (Within 0.5 mi),0.14,4,Acacia Network: Casa Promesa,40.844681,-73.902169
+X260,Julio Carballo Fields,Bronx,882,Covered (Within 0.5 mi),0.03,1,CFH Living Room Medical Clinic,40.815609,-73.889255
+X043,Ryan Triangle,Bronx,872,Covered (Within 0.5 mi),0.05,3,BOOM!Health Harm Reduction Center,40.815295,-73.92431
+M230,Poor Richard's Playground,Manhattan,806,Covered (Within 0.5 mi),0.38,2,Harlem United - El Faro,40.792624,-73.94287
+M095,Broadway Malls,Manhattan,760,Covered (Within 0.5 mi),0.4,1,St. Marys Center Inc ADHC,40.824851,-73.951604
+M054,Mitchel Square,Manhattan,756,Covered (Within 0.5 mi),0.08,2,New York Presbyterian Hospital Columbia Presbyterian Center,40.840242,-73.939978
+X217,Willis Playground,Bronx,706,Covered (Within 0.5 mi),0.33,3,BOOM!Health Harm Reduction Center,40.810991,-73.922837
+M285,Dr. Ronald E. McNair Playground,Manhattan,705,Covered (Within 0.5 mi),0.12,5,Northern Manhattan Nursing Home Inc,40.802538,-73.938092
+M009,Bennett Park,Manhattan,691,Covered (Within 0.5 mi),0.32,2,Washington Heights Corner Project,40.85286,-73.93811
+M086,Stuyvesant Square,Manhattan,667,Covered (Within 0.5 mi),0.07,2,New York Eye and Ear Infirmary of Montefiore,40.733455,-73.983553
+X258,Cleopatra Playground,Bronx,663,Covered (Within 0.5 mi),0.04,3,Acacia Network: Casa Promesa,40.845513,-73.90417
+M240,Audubon Playground,Manhattan,661,Covered (Within 0.5 mi),0.13,3,Incarnation Childrens Center,40.8416,-73.938067
+M028,Fort Washington Park,Manhattan,611,Covered (Within 0.5 mi),0.08,4,Fort Washington Park Pedestrian Ramp,40.836339,-73.951002
+X174,Webster Playground,Bronx,592,Covered (Within 0.5 mi),0.37,2,St. Barnabas Rehabilitation & Contributing Care Center,40.859381,-73.892887
+M031,Amelia Gorman Park,Manhattan,587,Covered (Within 0.5 mi),0.43,1,Washington Heights Corner Project,40.855688,-73.932403
+M019,Coleman Playground,Manhattan,523,Covered (Within 0.5 mi),0.21,2,Lower East Side Harm Reduction Center,40.711177,-73.993457
+X005,Bryan Park,Bronx,522,Covered (Within 0.5 mi),0.44,2,University Nursing Home,40.862143,-73.894225
+M088,Tompkins Square Park,Manhattan,495,Covered (Within 0.5 mi),0.32,1,New York Eye and Ear Infirmary of Montefiore,40.726451,-73.981713
+X295,Half-Nelson Playground,Bronx,474,Covered (Within 0.5 mi),0.02,3,CFH Nelson Medical Clinic,40.846819,-73.919265
+X010,Crotona Park,Bronx,466,Covered (Within 0.5 mi),0.22,4,VIP Community Services - Health Services Department,40.838696,-73.89171
+X039,Pelham Bay Park,Bronx,451,Covered (Within 0.5 mi),0.18,3,Kings Harbor Multicare Center,40.869745,-73.795807
+X106,Evelina Antonetty Playground,Bronx,442,Covered (Within 0.5 mi),0.17,4,BOOM!Health Harm Reduction Center,40.817507,-73.928294
+X145,La Finca del Sur Community Garden,Bronx,421,Covered (Within 0.5 mi),0.3,3,BOOM!Health Harm Reduction Center,40.812691,-73.930133
+X102,Ciccarone Park,Bronx,399,Covered (Within 0.5 mi),0.28,2,St. Barnabas Hospital,40.855967,-73.886704
+M042,Inwood Hill Park,Manhattan,367,Covered (Within 0.5 mi),0.19,2,New York Presbyterian Hospital - Allen Hospital,40.871455,-73.925263
+M095A,Broadway Malls,Manhattan,362,Covered (Within 0.5 mi),0.07,2,New York Presbyterian Hospital Columbia Presbyterian Center,40.834375,-73.944648
+M014,Jackie Robinson Park,Manhattan,345,Disposal Desert (More than 0.5 mi),0.63,0,Harlem Hospital Center,40.825996,-73.941527
+M208A,Alice Kornegay Triangle,Manhattan,340,Covered (Within 0.5 mi),0.18,3,Northern Manhattan Nursing Home Inc,40.80639,-73.935372
+M056,Morningside Park,Manhattan,339,Covered (Within 0.5 mi),0.08,4,St. Lukes Hospital,40.806426,-73.958384
+M055,Montefiore Square,Manhattan,324,Covered (Within 0.5 mi),0.48,1,St. Marys Center Inc ADHC,40.821517,-73.953591
+X182,Millbrook Playground,Bronx,311,Covered (Within 0.5 mi),0.18,2,CFH Jackson Medical Clinic,40.804168,-73.916479
+X002,Bronx Park,Bronx,290,Covered (Within 0.5 mi),0.15,2,CFH POTS Medical Clinic,40.849212,-73.877078
+M033,Hamilton Fish Park,Manhattan,287,Covered (Within 0.5 mi),0.16,2,New East Side Nursing Home,40.719699,-73.980739
+X092,Van Cortlandt Park,Bronx,273,Covered (Within 0.5 mi),0.17,4,North Central Bronx Hospital,40.893355,-73.891147
+X255,Bill Rainey Park,Bronx,241,Covered (Within 0.5 mi),0.11,2,St. Ann's Corner of Harm Reduction,40.819436,-73.897152
+X194,Captain Rivera Playground,Bronx,240,Covered (Within 0.5 mi),0.4,1,St. Ann's Corner of Harm Reduction,40.817934,-73.906933
+M082,Seward Park,Manhattan,239,Covered (Within 0.5 mi),0.04,3,Safe Horizon Streetwork Project Lower East Side,40.714904,-73.98912
+X047,Franz Sigel Park,Bronx,232,Covered (Within 0.5 mi),0.29,3,Lincoln Medical & Mental Health Center,40.82306,-73.925654
+X023,Graham Triangle,Bronx,230,Covered (Within 0.5 mi),0.35,2,BOOM!Health Harm Reduction Center,40.810806,-73.927397
+X148D,Walton Slope,Bronx,219,Covered (Within 0.5 mi),0.1,4,Bronx Lebanon Hospital Center - Concourse Division,40.84517,-73.911612
+M004,Allen Street Malls,Manhattan,217,Covered (Within 0.5 mi),0.1,3,Safe Horizon Streetwork Project Lower East Side,40.721313,-73.989309
+M067,Sophie Irene Loeb,Manhattan,211,Covered (Within 0.5 mi),0.11,2,Lower East Side Harm Reduction Center,40.713366,-73.994329
+M399,Bella Abzug Park,Manhattan,200,Covered (Within 0.5 mi),0.4,1,Positive Health Project,40.754975,-74.001144
+X305,Concrete Plant Park,Bronx,196,Covered (Within 0.5 mi),0.49,1,CFH Living Room Medical Clinic,40.825386,-73.885213
+X284,Printers Park,Bronx,193,Covered (Within 0.5 mi),0.44,2,CFH Living Room Medical Clinic,40.824322,-73.890855
+X033,Mosholu Parkway,Bronx,192,Covered (Within 0.5 mi),0.13,3,North Central Bronx Hospital,40.878254,-73.883307
+X029,Lyons Square Playground,Bronx,188,Covered (Within 0.5 mi),0.38,1,CFH Living Room Medical Clinic,40.822882,-73.888051
+X008,Claremont Park,Bronx,179,Covered (Within 0.5 mi),0.1,3,Bronx Lebanon Hospital Center - Concourse Division,40.839892,-73.907296
+X148E,Peace Park,Bronx,176,Covered (Within 0.5 mi),0.09,3,Acacia Network: Casa Promesa,40.845213,-73.905092
+X081,Mount Eden Malls,Bronx,173,Covered (Within 0.5 mi),0.03,4,Bronx Lebanon Hospital Center - Concourse Division,40.842892,-73.90907
+X022,Benjamin Gladstone Square,Bronx,168,Disposal Desert (More than 0.5 mi),0.54,0,St. Ann's Corner of Harm Reduction,40.825302,-73.89105
+X009,Monsignor Raul Del Valle Square,Bronx,166,Covered (Within 0.5 mi),0.26,2,CFH Living Room Medical Clinic,40.820651,-73.890772
+X148D1,Morris Mesa,Bronx,160,Covered (Within 0.5 mi),0.12,4,Bronx Lebanon Hospital Center - Concourse Division,40.845345,-73.90966
+M064,Lillian D Wald Playground,Manhattan,156,Covered (Within 0.5 mi),0.34,2,New East Side Nursing Home,40.712076,-73.984402
+X228,I-Am-Park,Bronx,153,Covered (Within 0.5 mi),0.4,1,CFH Jackson Medical Clinic,40.811289,-73.910198
+X148C3,Inwood Park,Bronx,147,Covered (Within 0.5 mi),0.21,3,Bronx Lebanon Hospital Center - Concourse Division,40.844751,-73.91532
+M108T,East River Walk,Manhattan,141,Covered (Within 0.5 mi),0.08,3,New York Presbyterian Hospital New York Weill Cornell Center,40.756345,-73.960133
+X001A,Aqueduct Walk,Bronx,128,Covered (Within 0.5 mi),0.18,4,CFH Susan's Place Medical Clinic,40.852781,-73.912091
+Q506,Gateway Park,Queens,121,Covered (Within 0.5 mi),0.28,1,Jamaica Hospital Medical Center,40.69715,-73.811989
+M072,Riverside Park,Manhattan,117,Covered (Within 0.5 mi),0.46,1,St. Marys Center Inc ADHC,40.826739,-73.952877
+M208D,Harlem River Park,Manhattan,112,Covered (Within 0.5 mi),0.21,3,Northern Manhattan Nursing Home Inc,40.806364,-73.934015
+M194,Alfred E. Smith Playground,Manhattan,111,Covered (Within 0.5 mi),0.19,3,Lower East Side Harm Reduction Center,40.710622,-73.997428
+M208E,Crack Is Wack Playground,Manhattan,110,Covered (Within 0.5 mi),0.11,3,CFH Wards Island Medical Clinic,40.80446,-73.931898
+B008,Betsy Head Park,Brooklyn,107,Covered (Within 0.5 mi),0.44,2,Schulman and Schachna Institute for Nursing and Rehabilitation,40.662698,-73.913336
+M107,Wards Island Park,Manhattan,105,Covered (Within 0.5 mi),0.4,2,Metropolitan Hospital Center,40.785817,-73.935302
+M304,West 186th Street Basketball Court,Manhattan,105,Covered (Within 0.5 mi),0.22,1,Washington Heights Corner Project,40.851879,-73.930928
+X037,O'Brien Oval,Bronx,105,Covered (Within 0.5 mi),0.17,4,Acacia Network: Casa Promesa,40.847888,-73.901324
+X148C4,Townsend Walk,Bronx,103,Covered (Within 0.5 mi),0.18,4,Bronx Lebanon Hospital Center - Concourse Division,40.845962,-73.912981
+B361,Boerum Park,Brooklyn,99,Covered (Within 0.5 mi),0.19,2,Hopkins Center for Rehabilitation and Healthcare,40.684652,-73.990325
+X014,Horseshoe Playground,Bronx,98,Covered (Within 0.5 mi),0.25,1,St. Ann's Corner of Harm Reduction,40.824149,-73.897671
+X233,Fountain Of Youth Playground,Bronx,97,Disposal Desert (More than 0.5 mi),0.5,0,St. Ann's Corner of Harm Reduction,40.813992,-73.905361
+X307,Barretto Point Park,Bronx,97,Disposal Desert (More than 0.5 mi),0.74,0,CFH Living Room Medical Clinic,40.80509,-73.888393
+M206,Tanahey Playground,Manhattan,96,Covered (Within 0.5 mi),0.27,2,Lower East Side Harm Reduction Center,40.710172,-73.99519
+M022,De Witt Clinton Park,Manhattan,93,Covered (Within 0.5 mi),0.33,1,St. Lukes - Roosevelt Hospital,40.768191,-73.994289
+X257,Mount Hope Playground,Bronx,91,Covered (Within 0.5 mi),0.02,3,CFH Susan's Place Medical Clinic,40.850244,-73.909497
+M104,Randall's Island Park,Manhattan,80,Covered (Within 0.5 mi),0.23,2,CFH Wards Island Medical Clinic,40.794268,-73.916985
+M124,First Park,Manhattan,79,Covered (Within 0.5 mi),0.49,1,Safe Horizon Streetwork Project Lower East Side,40.723583,-73.989527
+M234,Wright Brothers Playground,Manhattan,78,Disposal Desert (More than 0.5 mi),0.63,0,New York Presbyterian Hospital Columbia Presbyterian Center,40.831684,-73.941769
+X116,Rev J Polite Playground,Bronx,78,Covered (Within 0.5 mi),0.43,2,St. Ann's Corner of Harm Reduction,40.827133,-73.896876
+X148E1,Park,Bronx,76,Covered (Within 0.5 mi),0.13,3,Acacia Network: Casa Promesa,40.845206,-73.906344
+X190,Tiffany Playground,Bronx,75,Covered (Within 0.5 mi),0.37,1,St. Ann's Corner of Harm Reduction,40.824816,-73.894366
+X077,Featherbed Triangle,Bronx,74,Covered (Within 0.5 mi),0.06,2,CFH Nelson Medical Clinic,40.846445,-73.920862
+X053,O'Neill Triangle,Bronx,74,Disposal Desert (More than 0.5 mi),0.61,0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,40.823686,-73.911344
+X238,Saw Mill Playground,Bronx,72,Covered (Within 0.5 mi),0.38,1,CFH Jackson Medical Clinic,40.808911,-73.919373
+M047,Thomas Jefferson Park,Manhattan,70,Covered (Within 0.5 mi),0.34,1,Harlem United - El Faro,40.793258,-73.935318
+X243,Estella Diggs Park,Bronx,69,Covered (Within 0.5 mi),0.19,1,Bronx Lebanon Special Care Center,40.828991,-73.906162
+Q127,Marconi Park,Queens,68,Disposal Desert (More than 0.5 mi),0.68,0,AIDS Center of Queens County,40.693869,-73.795509
+M122,Captain Jacob Joseph Playground,Manhattan,65,Covered (Within 0.5 mi),0.16,3,Safe Horizon Streetwork Project Lower East Side,40.713588,-73.989817
+X063,Martin Luther King Triangle,Bronx,64,Disposal Desert (More than 0.5 mi),0.64,0,CFH Jackson Medical Clinic,40.81102,-73.903077
+X148A2,Plimpton Playground,Bronx,62,Covered (Within 0.5 mi),0.16,2,Hope Center for HIV & Nursing Care,40.843753,-73.922502
+X148A4,Park,Bronx,62,Covered (Within 0.5 mi),0.12,2,CFH Nelson Medical Clinic,40.845291,-73.921966
+B223PB,Rodney Park North,Brooklyn,61,Disposal Desert (More than 0.5 mi),0.6,0,Bedford Center for Nursing and Rehabilitation,40.709075,-73.956321
+B124,William Sheridan Playground,Brooklyn,61,Disposal Desert (More than 0.5 mi),0.95,0,New East Side Nursing Home,40.715211,-73.964165
+M223,Jacob H. Schiff Playground,Manhattan,61,Covered (Within 0.5 mi),0.43,1,St. Marys Center Inc ADHC,40.820511,-73.952023
+B126,Red Hook Recreation Area,Brooklyn,60,Covered (Within 0.5 mi),0.18,1,Turning Point Red Hook,40.671429,-74.006042
+X148C1,Featherbenches,Bronx,57,Covered (Within 0.5 mi),0.21,3,Bronx Lebanon Hospital Center - Concourse Division,40.845464,-73.914476
+M183,Peter Minuit Playground,Manhattan,55,Covered (Within 0.5 mi),0.18,2,Terence Cardinal Cooke Health Care Center,40.794772,-73.947231
+M208G,Harlem River Park,Manhattan,54,Covered (Within 0.5 mi),0.06,2,CFH Wards Island Medical Clinic,40.803595,-73.930908
+M178,Catherine Slip Malls,Manhattan,53,Covered (Within 0.5 mi),0.27,1,Lower East Side Harm Reduction Center,40.709516,-73.996145
+M026,Dyckman House Museum,Manhattan,53,Disposal Desert (More than 0.5 mi),0.64,0,New York Presbyterian Hospital - Allen Hospital,40.867439,-73.922869
+M080,Schiff Mall,Manhattan,51,Covered (Within 0.5 mi),0.19,3,Safe Horizon Streetwork Project Lower East Side,40.718697,-73.988693
+M148,White Playground,Manhattan,50,Covered (Within 0.5 mi),0.29,2,Terence Cardinal Cooke Health Care Center,40.791626,-73.945871
+M358,First Street Garden,Manhattan,47,Disposal Desert (More than 0.5 mi),0.54,0,Safe Horizon Streetwork Project Lower East Side,40.724011,-73.989604
+M071,Riverside Park,Manhattan,46,Covered (Within 0.5 mi),0.25,4,St. Marys Center Inc ADHC,40.806903,-73.968601
+M292,Sunshine Playground,Manhattan,45,Covered (Within 0.5 mi),0.26,2,Metropolitan Hospital Center,40.788493,-73.947847
+M108F,Triboro Plaza,Manhattan,45,Covered (Within 0.5 mi),0.03,4,CFH Wards Island Medical Clinic,40.802392,-73.933478
+B168,Continental Army Plaza,Brooklyn,44,Disposal Desert (More than 0.5 mi),0.71,0,Bedford Center for Nursing and Rehabilitation,40.71059,-73.960448
+X154,Melrose Playground,Bronx,44,Covered (Within 0.5 mi),0.24,3,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,40.820404,-73.918435
+X164,Dawson Playground,Bronx,43,Covered (Within 0.5 mi),0.05,2,St. Ann's Corner of Harm Reduction,40.819675,-73.898216
+X216,Abigail Playground,Bronx,43,Covered (Within 0.5 mi),0.33,1,St. Ann's Corner of Harm Reduction,40.81748,-73.904712
+M011,Chelsea Park,Manhattan,42,Covered (Within 0.5 mi),0.28,2,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,40.749938,-74.000718
+M108J,Park,Manhattan,42,Covered (Within 0.5 mi),0.37,1,CFH Wards Island Medical Clinic,40.797016,-73.929491
+M241,Nathan Straus Playground,Manhattan,41,Covered (Within 0.5 mi),0.15,2,New East Side Nursing Home,40.719319,-73.984172
+M300,Sherman Creek,Manhattan,41,Disposal Desert (More than 0.5 mi),0.66,0,CFH Nelson Medical Clinic,40.858133,-73.920981
+X026,Hines Park,Bronx,41,Covered (Within 0.5 mi),0.19,1,Bronx Lebanon Special Care Center,40.828656,-73.905587
+X290,Longfellow Playground,Bronx,40,Disposal Desert (More than 0.5 mi),0.6,0,CFH Living Room Medical Clinic,40.825595,-73.887557
+M010,Central Park,Manhattan,39,Covered (Within 0.5 mi),0.03,6,Terence Cardinal Cooke Health Care Center,40.782573,-73.965493
+M140,Recreational Area,Manhattan,37,Disposal Desert (More than 0.5 mi),0.64,0,New York Presbyterian Hospital Columbia Presbyterian Center,40.831077,-73.951672
+R046,Franklin D. Roosevelt Boardwalk and Beach,Staten Island,36,Disposal Desert (More than 0.5 mi),0.56,0,Staten Island University Hospital-North,40.580196,-74.072017
+M193,Abraham Lincoln Playground,Manhattan,36,Covered (Within 0.5 mi),0.17,2,Greater Harlem Nursing Home Company,40.812194,-73.937185
+X247,Fox Park,Bronx,34,Covered (Within 0.5 mi),0.36,2,St. Ann's Corner of Harm Reduction,40.814901,-73.898114
+X114,Goble Playground,Bronx,33,Covered (Within 0.5 mi),0.2,3,CFH Nelson Medical Clinic,40.843759,-73.917017
+Q067A,General Hart Playground,Queens,33,Covered (Within 0.5 mi),0.16,1,Regal Heights Rehabilitation and Healthcare Center,40.748732,-73.89731
+B096,Sgt. William Dougherty Playground,Brooklyn,33,Disposal Desert (More than 0.5 mi),1.16,0,CFH Peter Jay Sharp Center for Opportunity,40.72361,-73.937024
+X287,Ogden Plimpton Playground,Bronx,32,Covered (Within 0.5 mi),0.11,2,Hope Center for HIV & Nursing Care,40.841904,-73.923741
+M221,Gutenberg Playground,Manhattan,32,Covered (Within 0.5 mi),0.45,1,St. Lukes - Roosevelt Hospital,40.763464,-73.990165
+X148C5,Jennie Jerome Playground,Bronx,32,Covered (Within 0.5 mi),0.18,4,Bronx Lebanon Hospital Center - Concourse Division,40.845521,-73.913507
+M065,Luther Gulick Park,Manhattan,32,Covered (Within 0.5 mi),0.05,2,New East Side Nursing Home,40.715885,-73.981858
+X111,Cedar Playground,Bronx,32,Covered (Within 0.5 mi),0.46,1,CFH Susan's Place Medical Clinic,40.855096,-73.917432
+M132,Little Flower Playground,Manhattan,31,Covered (Within 0.5 mi),0.24,3,Safe Horizon Streetwork Project Lower East Side,40.712437,-73.988237
+X273,Rock Garden Park,Bronx,31,Disposal Desert (More than 0.5 mi),0.79,0,VIP Community Services - Health Services Department,40.835271,-73.885092
+M052,Madison Square Park,Manhattan,31,Covered (Within 0.5 mi),0.46,2,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,40.742046,-73.988025
+M079,St. Catherine's Park,Manhattan,31,Covered (Within 0.5 mi),0.23,3,New York Presbyterian Hospital New York Weill Cornell Center,40.765194,-73.958721
+X148C,Park,Bronx,30,Covered (Within 0.5 mi),0.19,3,CFH Nelson Medical Clinic,40.84541,-73.916034
+M144,John V. Lindsay East River Park,Manhattan,29,Covered (Within 0.5 mi),0.37,2,New East Side Nursing Home,40.717763,-73.974378
+X269,Cpl Fischer Park,Bronx,29,Covered (Within 0.5 mi),0.2,2,Hope Center for HIV & Nursing Care,40.840575,-73.92306
+X139,Gouverneur Morris Triangle,Bronx,29,Covered (Within 0.5 mi),0.07,2,CFH Jackson Medical Clinic,40.804661,-73.912745
+X179,Al Quiñones Playground,Bronx,29,Covered (Within 0.5 mi),0.34,1,St. Ann's Corner of Harm Reduction,40.815142,-73.901787
+X148H,Admiral Farragut Playground,Bronx,27,Covered (Within 0.5 mi),0.15,2,VIP Community Services - Health Services Department,40.843018,-73.891811
+M353,Riverside Park South,Manhattan,27,Covered (Within 0.5 mi),0.41,1,St. Lukes - Roosevelt Hospital,40.777509,-73.991264
+X004,Bronx River Parkway,Bronx,27,Covered (Within 0.5 mi),0.05,3,Montefiore Medical Center - North Division,40.8214,-73.871756
+B025,Cooper Park,Brooklyn,27,Disposal Desert (More than 0.5 mi),0.63,0,CFH Peter Jay Sharp Center for Opportunity,40.715699,-73.937352
+X064,Bryant Triangle,Bronx,26,Disposal Desert (More than 0.5 mi),0.67,0,CFH Living Room Medical Clinic,40.826581,-73.888617
+M235,Sol Lain Plgd,Manhattan,25,Covered (Within 0.5 mi),0.18,2,New East Side Nursing Home,40.714322,-73.983912
+M005,The Battery,Manhattan,25,Disposal Desert (More than 0.5 mi),0.6,0,DTH Pharmacy/ Downtown Pharmacy,40.702715,-74.015806
+M196,Playground One,Manhattan,24,Covered (Within 0.5 mi),0.12,3,Lower East Side Harm Reduction Center,40.712268,-73.9974
+M016,Cooper Triangle,Manhattan,23,Covered (Within 0.5 mi),0.38,1,New York Eye and Ear Infirmary of Montefiore,40.728704,-73.990795
+X348,River Avenue Parks,Bronx,23,Disposal Desert (More than 0.5 mi),0.56,0,Lincoln Medical & Mental Health Center,40.825826,-73.926756
+X263,Quarry Ballfields,Bronx,22,Covered (Within 0.5 mi),0.12,4,St. Barnabas Hospital,40.850692,-73.890413
+M091,Bennett Rest,Manhattan,22,Covered (Within 0.5 mi),0.49,1,Fort Washington Park Pedestrian Ramp,40.858088,-73.936482
+M043,Isham Park,Manhattan,21,Covered (Within 0.5 mi),0.3,2,New York Presbyterian Hospital - Allen Hospital,40.869324,-73.918684
+B141,City Line Park,Brooklyn,20,Disposal Desert (More than 0.5 mi),1.09,0,Linden Center for Nursing and Rehabilitation,40.679153,-73.875714
+X003,Pelham Parkway,Bronx,19,Covered (Within 0.5 mi),0.01,6,Morningside House Nursing Home Company,40.857145,-73.861902
+X336,Hunts Point Riverside Park,Bronx,19,Covered (Within 0.5 mi),0.38,1,CFH Living Room Medical Clinic,40.817784,-73.881303
+M187,Marx Brothers Playground,Manhattan,19,Covered (Within 0.5 mi),0.05,1,Metropolitan Hospital Center,40.784335,-73.946169
+M204,Moore Playground,Manhattan,19,Covered (Within 0.5 mi),0.31,5,Northern Manhattan Nursing Home Inc,40.809377,-73.938493
+M215,Cherry Tree Park,Manhattan,19,Covered (Within 0.5 mi),0.15,2,Metropolitan Hospital Center,40.787238,-73.947206
+X202,Marble Hill Playground,Bronx,18,Covered (Within 0.5 mi),0.22,3,Manhattanville Health Care Center,40.877387,-73.908229
+X162,Parkside Playground,Bronx,18,Disposal Desert (More than 0.5 mi),0.75,0,Pelham Parkway Nursing Home,40.868553,-73.868024
+X158,Sedgwick Playground,Bronx,17,Covered (Within 0.5 mi),0.17,2,CFH Nelson Medical Clinic,40.845678,-73.923347
+B418,Valentino Pier,Brooklyn,17,Disposal Desert (More than 0.5 mi),0.76,0,Turning Point Red Hook,40.678509,-74.018785
+M125C,West 4th Street Courts,Manhattan,17,Covered (Within 0.5 mi),0.23,1,VillageCare Rehabilitation and Nursing Center,40.731243,-74.000935
+R016,Great Kills Park,Staten Island,17,Disposal Desert (More than 0.5 mi),1.54,0,Staten Island University Hospital-North,40.55511,-74.104229
+Q015,Forest Park,Queens,17,Covered (Within 0.5 mi),0.44,1,Triangle Pharmacy,40.698752,-73.860937
+X015,Joseph Rodman Drake Park & Enslaved African Burial Ground,Bronx,17,Disposal Desert (More than 0.5 mi),0.55,0,CFH Living Room Medical Clinic,40.810294,-73.882506
+X306,Garrison Park,Bronx,17,Covered (Within 0.5 mi),0.43,1,CFH Living Room Medical Clinic,40.822074,-73.884394
+X103,People's Park,Bronx,16,Covered (Within 0.5 mi),0.29,3,CFH Jackson Medical Clinic,40.809503,-73.917
+X147A,Starlight Park,Bronx,16,Disposal Desert (More than 0.5 mi),0.84,0,CFH Living Room Medical Clinic,40.832605,-73.882803
+M247,St. James Triangle,Manhattan,15,Covered (Within 0.5 mi),0.14,2,Lower East Side Harm Reduction Center,40.712757,-73.998515
+X001B,Barnhill Square,Bronx,15,Covered (Within 0.5 mi),0.13,3,"Jewish Home Lifecare, Harry and Jeanette Weinber Campus",40.868146,-73.89969
+B223PA,Rodney Park Center,Brooklyn,14,Disposal Desert (More than 0.5 mi),0.56,0,Bedford Center for Nursing and Rehabilitation,40.70854,-73.956659
+M186,Brigadier General Charles Young Playground,Manhattan,14,Covered (Within 0.5 mi),0.27,3,Greater Harlem Nursing Home Company,40.819219,-73.935738
+X032,Railroad Park,Bronx,14,Disposal Desert (More than 0.5 mi),0.59,0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,40.825096,-73.915415
+M156,McKenna Square,Manhattan,13,Covered (Within 0.5 mi),0.19,2,New York Presbyterian Hospital Columbia Presbyterian Center,40.83843,-73.939356
+M155,Courtney Callender Playground,Manhattan,13,Covered (Within 0.5 mi),0.29,5,Harlem Hospital Center,40.810031,-73.940154
+X146,Flynn Playground,Bronx,13,Covered (Within 0.5 mi),0.47,1,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,40.821049,-73.911933
+X085,Slattery Playground,Bronx,13,Covered (Within 0.5 mi),0.39,2,St. Barnabas Rehabilitation & Contributing Care Center,40.857322,-73.898481
+B156,Powell Playground,Brooklyn,12,Disposal Desert (More than 0.5 mi),0.61,0,CFH Brownsville Medical Clinic,40.671195,-73.904828
+Q402,Latimer Playground,Queens,12,Disposal Desert (More than 0.5 mi),0.79,0,AIDS Center of Queens County,40.696517,-73.786189
+M321,Lower East Side Playground,Manhattan,11,Covered (Within 0.5 mi),0.18,1,New York Eye and Ear Infirmary of Montefiore,40.729405,-73.983006
+B107,Lion's Pride Playground,Brooklyn,11,Disposal Desert (More than 0.5 mi),0.82,0,Brookdale Hospital Medical Center,40.662668,-73.899726
+X265,Galileo Playground,Bronx,11,Covered (Within 0.5 mi),0.24,3,CFH Nelson Medical Clinic,40.848653,-73.915637
+B223PD,Rodney Playground Center,Brooklyn,11,Disposal Desert (More than 0.5 mi),0.7,0,Bedford Center for Nursing and Rehabilitation,40.71027,-73.955571
+X021,Drew Playground,Bronx,11,Covered (Within 0.5 mi),0.09,1,Bronx Lebanon Special Care Center,40.833145,-73.903332
+X034,Rev. T. Wendell Foster Park and Recreation Center,Bronx,11,Disposal Desert (More than 0.5 mi),0.56,0,Hope Center for HIV & Nursing Care,40.831688,-73.924909
+X038,Washington's Walk,Bronx,11,Covered (Within 0.5 mi),0.29,4,Kings Terrace Health Care Center,40.874816,-73.900887
+M165,Baruch Playground,Manhattan,11,Covered (Within 0.5 mi),0.27,1,New East Side Nursing Home,40.717514,-73.976715
+X131,Lozada Playground,Bronx,11,Covered (Within 0.5 mi),0.47,1,CFH Wards Island Medical Clinic,40.807917,-73.924927
+X058,Keltch Park,Bronx,11,Covered (Within 0.5 mi),0.38,3,CFH Nelson Medical Clinic,40.840612,-73.917712
+M295,Mercer Playground,Manhattan,10,Covered (Within 0.5 mi),0.42,1,VillageCare Rehabilitation and Nursing Center,40.727457,-73.996427
+M273,Wagner Houses Pool,Manhattan,10,Covered (Within 0.5 mi),0.08,4,CFH Wards Island Medical Clinic,40.801679,-73.932612
+M236,Samuel Seabury Playground,Manhattan,10,Covered (Within 0.5 mi),0.27,1,Metropolitan Hospital Center,40.785349,-73.950825
+M214,Blake Hobbs Playground,Manhattan,10,Covered (Within 0.5 mi),0.22,2,Metropolitan Hospital Center,40.788519,-73.94441
+B012,Brower Park,Brooklyn,10,Covered (Within 0.5 mi),0.39,1,Interfaith Medical Center,40.674274,-73.943662
+R003,Barrett Park,Staten Island,10,Disposal Desert (More than 0.5 mi),0.82,0,Richmond University Medical Center,40.625096,-74.115614
+X211,Stebbins Playground,Bronx,10,Covered (Within 0.5 mi),0.14,1,St. Ann's Corner of Harm Reduction,40.822794,-73.898511
+M077,St. Nicholas Park,Manhattan,10,Covered (Within 0.5 mi),0.26,3,St. Marys Center Inc ADHC,40.81719,-73.949057
+M127,Bushman Steps,Manhattan,10,Disposal Desert (More than 0.5 mi),0.61,0,New York Presbyterian Hospital Columbia Presbyterian Center,40.832133,-73.940292
+M060C,Park Avenue Malls,Manhattan,10,Covered (Within 0.5 mi),0.04,3,Memorial Hospital for Cancer and Allied Diseases,40.786834,-73.952343
+X248,Barretto Park,Bronx,10,Covered (Within 0.5 mi),0.28,1,CFH Living Room Medical Clinic,40.812845,-73.888629
+M089,Union Square Park,Manhattan,9,Covered (Within 0.5 mi),0.33,1,New York Eye and Ear Infirmary of Montefiore,40.736103,-73.990261
+M027,Downing Street Playground,Manhattan,9,Covered (Within 0.5 mi),0.11,1,VillageCare Rehabilitation and Nursing Center,40.729882,-74.002673
+M270,Dry Dock Playground,Manhattan,8,Disposal Desert (More than 0.5 mi),0.63,0,New York Eye and Ear Infirmary of Montefiore,40.72546,-73.975455
+B114,Msgr. McGolrick Park,Brooklyn,8,Disposal Desert (More than 0.5 mi),1.28,0,CFH Peter Jay Sharp Center for Opportunity,40.72444,-73.943354
+M076,St. Vartan Park,Manhattan,8,Covered (Within 0.5 mi),0.23,1,NYU Hospital for Joint Diseases,40.74514,-73.973708
+Q066F,Hoyt Playground,Queens,7,Covered (Within 0.5 mi),0.38,2,New York Center for Rehabilitation and Nursing,40.771592,-73.917208
+R065,Richmond Parkway,Staten Island,7,Covered (Within 0.5 mi),0.26,3,Eger Health Care Center of Staten Island,40.532341,-74.199751
+Q465,Socrates Sculpture Park,Queens,7,Covered (Within 0.5 mi),0.24,1,Coler-Goldwater Specialty Hospital and Nursing Facility,40.768407,-73.936818
+X274,Mount Hope Garden,Bronx,7,Covered (Within 0.5 mi),0.27,2,CFH Susan's Place Medical Clinic,40.852558,-73.905359
+X187,Givan Square,Bronx,7,Covered (Within 0.5 mi),0.14,2,Eastchester Rehabilitation and Healthcare Center,40.868989,-73.842842
+M160,Fred Samuel Playground,Manhattan,7,Covered (Within 0.5 mi),0.15,2,Greater Harlem Nursing Home Company,40.817156,-73.939237
+M003,Annunciation Playground,Manhattan,7,Covered (Within 0.5 mi),0.31,1,St. Marys Center Inc ADHC,40.818273,-73.952119
+B223OC,Rodney Park South,Brooklyn,7,Covered (Within 0.5 mi),0.49,1,Bedford Center for Nursing and Rehabilitation,40.707675,-73.957192
+M108T01,East River Esplanade,Manhattan,6,Covered (Within 0.5 mi),0.12,3,CFH Wards Island Medical Clinic,40.789073,-73.937279
+Q066D,Triborough Bridge Playground D,Queens,6,Covered (Within 0.5 mi),0.17,2,New York Center for Rehabilitation and Nursing,40.773496,-73.921559
+M249,Penn South Playground,Manhattan,6,Covered (Within 0.5 mi),0.22,1,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,40.747508,-73.998568
+R020,Egbert Triangle,Staten Island,6,Disposal Desert (More than 0.5 mi),0.6,0,Coney Island Hospital - Staten Island,40.625131,-74.144425
+X272,Ranaqua Playground,Bronx,6,Covered (Within 0.5 mi),0.45,1,CFH Jackson Medical Clinic,40.806721,-73.92216
+B214,Linden Park,Brooklyn,6,Covered (Within 0.5 mi),0.37,1,Linden Center for Nursing and Rehabilitation,40.658403,-73.887286
+X267,Eae J Mitchell Park,Bronx,6,Disposal Desert (More than 0.5 mi),0.75,0,VIP Community Services - Health Services Department,40.836461,-73.88439
+M208C,Harlem River Park,Manhattan,6,Covered (Within 0.5 mi),0.28,3,Northern Manhattan Nursing Home Inc,40.807851,-73.934615
+M205,Playground One Twenty Five CXXV,Manhattan,6,Covered (Within 0.5 mi),0.21,2,St. Marys Center Inc ADHC,40.810899,-73.955555
+M081,Carl Schurz Park,Manhattan,6,Covered (Within 0.5 mi),0.22,1,Coler-Goldwater Specialty Hospital and Nursing Facility,40.775317,-73.943328
+M191,Father Demo Square,Manhattan,5,Covered (Within 0.5 mi),0.15,1,VillageCare Rehabilitation and Nursing Center,40.730167,-74.002171
+B149A,Elton Playground,Brooklyn,5,Covered (Within 0.5 mi),0.13,1,Linden Center for Nursing and Rehabilitation,40.665872,-73.880671
+X070,Heath Triangle,Bronx,5,Covered (Within 0.5 mi),0.21,4,Kings Terrace Health Care Center,40.868732,-73.90758
+M154,Mathews-Palmer Playground,Manhattan,5,Covered (Within 0.5 mi),0.47,1,Positive Health Project,40.761403,-73.992736
+B103,Cypress Hills Playground,Brooklyn,5,Disposal Desert (More than 0.5 mi),0.62,0,Linden Center for Nursing and Rehabilitation,40.670444,-73.871681
+M243,Eugene McCabe Field,Manhattan,5,Covered (Within 0.5 mi),0.03,4,Henry J. Carter Skilled Nursing Facility,40.802395,-73.941644
+B017,Bushwick Playground,Brooklyn,5,Disposal Desert (More than 0.5 mi),0.76,0,CFH Bushwick Medical Clinic,40.695895,-73.912123
+X087,Zimmerman Playground,Bronx,5,Disposal Desert (More than 0.5 mi),0.7,0,Pelham Parkway Nursing Home,40.866155,-73.868738
+M170,Petrosino Square,Manhattan,5,Disposal Desert (More than 0.5 mi),0.52,0,Lower East Side Harm Reduction Center,40.721761,-73.997415
+B225,St. Andrew's Playground,Brooklyn,5,Covered (Within 0.5 mi),0.21,1,Interfaith Medical Center,40.678686,-73.942235
+X119,Alexander's Alley,Bronx,4,Covered (Within 0.5 mi),0.3,3,BOOM!Health Harm Reduction Center,40.811489,-73.923244
+M289,East River Esplanade,Manhattan,4,Covered (Within 0.5 mi),0.28,1,NYU Hospital for Joint Diseases,40.745807,-73.969745
+X169,Agnes Haywood Playground,Bronx,4,Covered (Within 0.5 mi),0.4,1,Bronx Park Rehabilitation & Nursing Center,40.880251,-73.861868
+X168,Nelson Playground,Bronx,4,Disposal Desert (More than 0.5 mi),0.53,0,Hope Center for HIV & Nursing Care,40.834803,-73.926848
+X344,Mill Pond Park,Bronx,4,Covered (Within 0.5 mi),0.43,2,Lincoln Medical & Mental Health Center,40.823186,-73.931782
+M213,Mae Grant Playground,Manhattan,4,Covered (Within 0.5 mi),0.1,1,Terence Cardinal Cooke Health Care Center,40.792439,-73.94944
+M369,Pier 42,Manhattan,4,Covered (Within 0.5 mi),0.45,2,New East Side Nursing Home,40.709995,-73.981945
+R031,Wolfe's Pond Park,Staten Island,4,Covered (Within 0.5 mi),0.15,1,Staten Island University Hospital-South,40.524933,-74.194309
+M259,McKinley Playground,Manhattan,4,Disposal Desert (More than 0.5 mi),0.5,0,New East Side Nursing Home,40.724254,-73.985778
+X242,Youth Village,Bronx,4,Covered (Within 0.5 mi),0.19,1,Bronx Lebanon Special Care Center,40.82882,-73.902849
+X148B,Park,Bronx,4,Covered (Within 0.5 mi),0.1,3,CFH Nelson Medical Clinic,40.84535,-73.917797
+B227,P.S. 125 Playground,Brooklyn,4,Disposal Desert (More than 0.5 mi),0.69,0,Schulman and Schachna Institute for Nursing and Rehabilitation,40.665147,-73.909068
+M017,Corlears Hook Park,Manhattan,4,Covered (Within 0.5 mi),0.36,1,New East Side Nursing Home,40.711667,-73.979587
+B057,Marine Park,Brooklyn,3,Covered (Within 0.5 mi),0.08,2,Sheepshead Nursing & Rehabilitation Center,40.595701,-73.91833
+M263,Bellevue South Park,Manhattan,3,Covered (Within 0.5 mi),0.17,2,NYU Hospital for Joint Diseases,40.740033,-73.978058
+M239,P.S. 155 Playground,Manhattan,3,Covered (Within 0.5 mi),0.25,4,Harlem United - El Faro,40.797378,-73.935398
+M203A,Trygve Lie Plaza,Manhattan,3,Disposal Desert (More than 0.5 mi),0.52,0,NYU Hospital for Joint Diseases,40.748584,-73.970377
+X078,Franklin Triangle,Bronx,3,Covered (Within 0.5 mi),0.35,1,Bronx Lebanon Special Care Center,40.827091,-73.907333
+B223PE,Blue Playground,Brooklyn,3,Disposal Desert (More than 0.5 mi),0.75,0,Bedford Center for Nursing and Rehabilitation,40.7111,-73.954971
+X150J,Bailey Playground,Bronx,3,Covered (Within 0.5 mi),0.12,3,Kingsbridge Heights Rehabilitation and Care Center,40.88164,-73.900362
+B145,Thomas Greene Playground,Brooklyn,3,Covered (Within 0.5 mi),0.26,2,New York City AIDS Housing Network,40.680317,-73.985351
+X137,Jerome Park,Bronx,3,Covered (Within 0.5 mi),0.33,3,Kingsbridge Heights Rehabilitation and Care Center,40.879279,-73.89157
+M161,McCaffrey Playground,Manhattan,3,Covered (Within 0.5 mi),0.31,1,Positive Health Project,40.758863,-73.991173
+X028,Joyce Kilmer Park,Bronx,3,Disposal Desert (More than 0.5 mi),0.71,0,Lincoln Medical & Mental Health Center,40.828562,-73.922641
+M199,Monsignor Kett Playground,Manhattan,3,Disposal Desert (More than 0.5 mi),0.82,0,New York Presbyterian Hospital - Allen Hospital,40.862332,-73.92094
+R141,Graniteville Swamp Park,Staten Island,3,Disposal Desert (More than 0.5 mi),0.86,0,Coney Island Hospital - Staten Island,40.624848,-74.173232
+X353,Yolanda García Park,Bronx,3,Disposal Desert (More than 0.5 mi),0.51,0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,40.823108,-73.913784
+B102,Crispus Attucks Playground,Brooklyn,2,Covered (Within 0.5 mi),0.42,1,Center for Nursing & Rehabilitation,40.681571,-73.959181
+M228,Henry M. Jackson Playground,Manhattan,2,Covered (Within 0.5 mi),0.21,2,New East Side Nursing Home,40.713983,-73.981488
+M288,Ramon Aponte Park,Manhattan,2,Disposal Desert (More than 0.5 mi),0.51,0,Positive Health Project,40.761412,-73.989376
+B052,Leif Ericson Park,Brooklyn,2,Covered (Within 0.5 mi),0.49,1,Norwegian Christian Home and Health Center,40.632271,-74.014319
+B062,Memorial Gore,Brooklyn,2,Disposal Desert (More than 0.5 mi),0.86,0,CFH Peter Jay Sharp Center for Opportunity,40.714881,-73.942318
+X207,Pontiac Playground,Bronx,2,Disposal Desert (More than 0.5 mi),0.61,0,St. Ann's Corner of Harm Reduction,40.81423,-73.908226
+X256,Pelham Bay Little League,Bronx,2,Covered (Within 0.5 mi),0.45,2,New York Westchester Square Medical Center,40.841499,-73.839383
+X157,Mazzei Playground,Bronx,2,Covered (Within 0.5 mi),0.09,2,Pelham Parkway Nursing Home,40.862666,-73.858458
+X052,Triangle,Bronx,2,Disposal Desert (More than 0.5 mi),0.6,0,Bronx Lebanon Special Care Center,40.82451,-73.910834
+M113,Joseph C. Sauer Park,Manhattan,2,Covered (Within 0.5 mi),0.35,1,New York Eye and Ear Infirmary of Montefiore,40.728188,-73.979733
+X148A3,Bridge Playground,Bronx,2,Covered (Within 0.5 mi),0.11,2,Hope Center for HIV & Nursing Care,40.844281,-73.924186
+B286,Bartlett Playground,Brooklyn,2,Covered (Within 0.5 mi),0.19,1,Woodhull Medical & Mental Health Center,40.700913,-73.946095
+X148C7,Jerome Playground South,Bronx,2,Covered (Within 0.5 mi),0.15,4,Bronx Lebanon Hospital Center - Concourse Division,40.844833,-73.913987
+X073,Young Park,Bronx,2,Disposal Desert (More than 0.5 mi),1.17,0,New York Westchester Square Medical Center,40.839853,-73.87088
+X031,McKinley Square,Bronx,2,Covered (Within 0.5 mi),0.18,1,Bronx Lebanon Special Care Center,40.831118,-73.900684
+M171,Cherry Clinton Playground,Manhattan,2,Covered (Within 0.5 mi),0.36,2,Safe Horizon Streetwork Project Lower East Side,40.711313,-73.98628
+M108P,Sutton Parks,Manhattan,2,Disposal Desert (More than 0.5 mi),0.6,0,New York Presbyterian Hospital New York Weill Cornell Center,40.757097,-73.960049
+X013,Devoe Park,Bronx,2,Covered (Within 0.5 mi),0.13,3,University Nursing Home,40.863539,-73.905243
+M108G,Playground 103 CIII,Manhattan,2,Covered (Within 0.5 mi),0.31,1,Metropolitan Hospital Center,40.787023,-73.939125
+M123,Peretz Square,Manhattan,2,Covered (Within 0.5 mi),0.46,2,New East Side Nursing Home,40.722886,-73.987817
+M066,Dr. Gertrude B. Kelly Playground,Manhattan,2,Disposal Desert (More than 0.5 mi),0.59,0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,40.741591,-74.002058
+M207,Father Fagan Park,Manhattan,2,Covered (Within 0.5 mi),0.14,1,VillageCare Rehabilitation and Nursing Center,40.726543,-74.003437
+M294,Ruppert Park,Manhattan,2,Covered (Within 0.5 mi),0.36,1,Metropolitan Hospital Center,40.780957,-73.950131
+M258,East River Playground,Manhattan,2,Covered (Within 0.5 mi),0.44,1,Metropolitan Hospital Center,40.789324,-73.938214
+X291,Walton Park,Bronx,1,Covered (Within 0.5 mi),0.4,1,CFH Susan's Place Medical Clinic,40.855251,-73.905186
+B077,Coffey Park,Brooklyn,1,Covered (Within 0.5 mi),0.24,1,Turning Point Red Hook,40.677666,-74.008464
+B058,McCarren Park,Brooklyn,1,Disposal Desert (More than 0.5 mi),1.31,0,CFH Peter Jay Sharp Center for Opportunity,40.721617,-73.952275
+X288,West Farms Rapids,Bronx,1,Disposal Desert (More than 0.5 mi),0.83,0,VIP Community Services - Health Services Department,40.840658,-73.878054
+B117,Lindsay Triangle,Brooklyn,1,Covered (Within 0.5 mi),0.43,1,Woodhull Medical & Mental Health Center,40.704205,-73.948297
+M257,Clement Clarke Moore Park,Manhattan,1,Disposal Desert (More than 0.5 mi),0.52,0,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,40.746636,-74.00432
+X369,Watson Houses Playground,Bronx,1,Disposal Desert (More than 0.5 mi),0.78,0,CFH Living Room Medical Clinic,40.826109,-73.881175
+M280,Tramway Plaza,Manhattan,1,Disposal Desert (More than 0.5 mi),0.52,0,Memorial Hospital for Cancer and Allied Diseases,40.761039,-73.964377
+M279,Duarte Square,Manhattan,1,Covered (Within 0.5 mi),0.4,1,VillageCare Rehabilitation and Nursing Center,40.722646,-74.005414
+M217,Howard Bennett Playground,Manhattan,1,Covered (Within 0.5 mi),0.05,2,Harlem Hospital Center,40.813673,-73.938675
+M281,Clinton Community Garden,Manhattan,1,Disposal Desert (More than 0.5 mi),0.53,0,St. Lukes - Roosevelt Hospital,40.762779,-73.991734
+M226,Augustus St. Gaudens Playground,Manhattan,1,Covered (Within 0.5 mi),0.26,2,New York Eye and Ear Infirmary of Montefiore,40.735655,-73.982155
+Q362,Playground Ninety,Queens,1,Disposal Desert (More than 0.5 mi),0.82,0,Elmhurst Care Center,40.757316,-73.878583
+M069,Vesuvio Playground,Manhattan,1,Covered (Within 0.5 mi),0.23,1,VillageCare Rehabilitation and Nursing Center,40.725367,-74.002526
+X123,Noble Playground,Bronx,1,Disposal Desert (More than 0.5 mi),1.18,0,VIP Community Services - Health Services Department,40.837387,-73.872388
+R150,Graniteville Quarry Park,Staten Island,1,Covered (Within 0.5 mi),0.08,1,Coney Island Hospital - Staten Island,40.624956,-74.153995
+M203C,Dag Hammarskjold Plaza,Manhattan,1,Disposal Desert (More than 0.5 mi),0.79,0,NYU Hospital for Joint Diseases,40.752306,-73.968806
+Q471,Hunter's Point South Park,Queens,1,Disposal Desert (More than 0.5 mi),0.6,0,NYU Hospital for Joint Diseases,40.741056,-73.96181
+M386,Imagination Playground,Manhattan,1,Covered (Within 0.5 mi),0.27,1,DTH Pharmacy/ Downtown Pharmacy,40.706156,-74.00405
+Q226,Hallets Cove Playground,Queens,1,Covered (Within 0.5 mi),0.29,2,Coler-Goldwater Specialty Hospital and Nursing Facility,40.773125,-73.937613
+M198,"Martin Luther King, Jr. Playground",Manhattan,1,Covered (Within 0.5 mi),0.41,2,Terence Cardinal Cooke Health Care Center,40.800208,-73.950389
+M227,Peter's Field,Manhattan,1,Covered (Within 0.5 mi),0.31,2,New York Eye and Ear Infirmary of Montefiore,40.73611,-73.981576
+M189,Roosevelt Triangle,Manhattan,1,Covered (Within 0.5 mi),0.22,1,St. Marys Center Inc ADHC,40.8114,-73.954463
+M192,Stanley Isaacs Playground,Manhattan,1,Covered (Within 0.5 mi),0.11,1,Metropolitan Hospital Center,40.783455,-73.944098
+X093,Van Nest Park,Bronx,1,Disposal Desert (More than 0.5 mi),0.9,0,New York Westchester Square Medical Center,40.843372,-73.865809
+X051,University Woods,Bronx,1,Disposal Desert (More than 0.5 mi),0.61,0,CFH Susan's Place Medical Clinic,40.85903,-73.915421
+M125D,Minetta Triangle,Manhattan,1,Covered (Within 0.5 mi),0.15,1,VillageCare Rehabilitation and Nursing Center,40.729928,-74.001821
+X056,Park,Bronx,1,Covered (Within 0.5 mi),0.48,1,Bronx Lebanon Special Care Center,40.825133,-73.908093
+M120A,William F. Passannante Ballfield,Manhattan,1,Covered (Within 0.5 mi),0.1,1,VillageCare Rehabilitation and Nursing Center,40.728572,-74.002282
+X219,Arcilla Playground,Bronx,1,Disposal Desert (More than 0.5 mi),0.58,0,Bronx Lebanon Special Care Center,40.827082,-73.914293
+X178,Matthews Muliner Playground,Bronx,1,Disposal Desert (More than 0.5 mi),0.65,0,Morningside House Nursing Home Company,40.846917,-73.861501
+M108N,Peter Detmold Park,Manhattan,1,Disposal Desert (More than 0.5 mi),0.92,0,NYU Hospital for Joint Diseases,40.753095,-73.964089
+X148J2,Boone Slope,Bronx,1,Disposal Desert (More than 0.5 mi),0.79,0,VIP Community Services - Health Services Department,40.837193,-73.882408
+M053,Theodore Roosevelt Park,Manhattan,1,Disposal Desert (More than 0.5 mi),0.85,0,Memorial Hospital for Cancer and Allied Diseases,40.781356,-73.974059
+M045,John Jay Park,Manhattan,1,Covered (Within 0.5 mi),0.22,3,Hospital for Speical Surgery- Ambulatory Care,40.769181,-73.949591
+M038,James J Walker Park,Manhattan,1,Covered (Within 0.5 mi),0.08,1,VillageCare Rehabilitation and Nursing Center,40.729899,-74.006105
+X164A,Wishing Well Garden,Bronx,1,Covered (Within 0.5 mi),0.06,2,St. Ann's Corner of Harm Reduction,40.819499,-73.898631
+B223R,Jaime Campiz Playground,Brooklyn,1,Disposal Desert (More than 0.5 mi),0.89,0,Bedford Center for Nursing and Rehabilitation,40.713438,-73.954463
+X214,Magenta Playground,Bronx,1,Disposal Desert (More than 0.5 mi),0.74,0,Montefiore Hospital,40.873579,-73.867872
+B132,Gilbert Ramirez Park,Brooklyn,1,Covered (Within 0.5 mi),0.29,1,CFH Peter Jay Sharp Center for Opportunity,40.706047,-73.934367
+X196,Haffen Park,Bronx,1,Covered (Within 0.5 mi),0.03,3,Workmens Circle Multicare Center,40.87369,-73.839166
+X264,Field Of Dreams Court,Bronx,1,Disposal Desert (More than 0.5 mi),0.55,0,St. Ann's Corner of Harm Reduction,40.826584,-73.892272
+M277,Hell's Kitchen Park,Manhattan,0,Disposal Desert (More than 0.5 mi),0.53,0,St. Lukes - Roosevelt Hospital,40.763012,-73.992552
+M402,Chelsea Green,Manhattan,0,Covered (Within 0.5 mi),0.45,1,Gay Men Health Crisis-The David Geffen Center for HIV Testing and Health Education,40.741592,-73.996057
+M007,Bowling Green,Manhattan,0,Disposal Desert (More than 0.5 mi),0.5,0,DTH Pharmacy/ Downtown Pharmacy,40.705068,-74.013642

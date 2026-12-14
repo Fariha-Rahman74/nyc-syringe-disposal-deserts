@@ -1,0 +1,16 @@
+gispropnum,signname,borough,park_name,collection_logs,ground_syringes,kiosk_syringes,total_syringes,pct_ground,site_name,days_hours,nearest_dropoff_ft,nearest_dropoff_miles,dropoffs_within_0_25_mi,dropoffs_within_0_5_mi,is_disposal_desert
+M029,Fort Tryon Park,Manhattan,Fort Tryon Park,89,3283,0,3283,100.0,Washington Heights Corner Project,"Monday, Tuesday, Friday 9am-5pm; Wednesday 10AM-5PM; Thursday 9AM-7PM",2979.7301141707812,0.564342824653557,0,0,True
+B228,Dr. Green Playground,Brooklyn,Dr. Green Playground,3,2035,0,2035,100.0,CFH Brownsville Medical Clinic,Wednesday and Friday 9am-5pm,3288.406354712702,0.6228042338471027,0,0,True
+X030,Macombs Dam Park,Bronx,Macombs Dam Park,75,1162,0,1162,100.0,Lincoln Medical & Mental Health Center,24/7,3332.052772130653,0.6310706007823207,0,0,True
+M014,Jackie Robinson Park,Manhattan,Jackie Robinson Park,41,345,0,345,100.0,Harlem Hospital Center,Monday-Thursday 6am-3pm,3349.999179754101,0.634469541620095,0,0,True
+X022,Benjamin Gladstone Square,Bronx,Benjamin Gladstone Square,21,168,0,168,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,2834.329951543784,0.5368049150651106,0,0,True
+X307,Barretto Point Park,Bronx,Barretto Point Park,11,97,0,97,100.0,CFH Living Room Medical Clinic,Tuesday and Thursday 9am-5pm,3907.92524496772,0.7401373570014621,0,0,True
+X233,Fountain Of Youth Playground,Bronx,Fountain Of Youth Playground,31,97,0,97,100.0,St. Ann's Corner of Harm Reduction,Monday-Friday 7am-4pm,2664.187959383273,0.5045810529134988,0,0,True
+M234,Wright Brothers Playground,Manhattan,Wright Brothers Playground,3,78,0,78,100.0,New York Presbyterian Hospital Columbia Presbyterian Center,24/7,3313.043577963585,0.6274703746143153,0,0,True
+X053,O'Neill Triangle,Bronx,O'Neill Triangle,34,74,0,74,100.0,Planned Parenthood of NYC Project St Beat Mobile Van - Central Office,"Call for mobile unit locations and hours, changes daily",3219.20817313659,0.6096985176395057,0,0,True
+Q127,Marconi Park,Queens,Marconi Park,7,68,0,68,100.0,AIDS Center of Queens County,Monday-Friday 9am-5pm,3611.5397411254175,0.6840037388495109,0,0,True
+X063,Martin Luther King Triangle,Bronx,Martin Luther King Triangle,10,64,0,64,100.0,CFH Jackson Medical Clinic,"Monday, Wednesday, Thursday & Friday 9",3371.3638229863495,0.6385158755655965,0,0,True
+B223PB,Rodney Park North,Brooklyn,Rodney Park North,2,61,0,61,100.0,Bedford Center for Nursing and Rehabilitation,Mondays and Thursdays 10am-2pm,3171.0526677221856,0.6005781567655655,0,0,True
+B124,William Sheridan Playground,Brooklyn,William Sheridan Playground,2,61,0,61,100.0,New East Side Nursing Home,Monday 7am-8am,5027.01380694794,0.9520859482855947,0,0,True
+M026,Dyckman House Museum,Manhattan,Dyckman House Museum,4,53,0,53,100.0,New York Presbyterian Hospital - Allen Hospital,Monday-Friday 8am-8pm,3368.2238791792183,0.6379211892384883,0,0,True
+M358,First Street Garden,Manhattan,First Street Garden,10,47,0,47,100.0,Safe Horizon Streetwork Project Lower East Side,Call for mobbile unit locations and hours,2842.8161303284455,0.5384121458955389,0,0,True
