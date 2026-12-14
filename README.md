@@ -41,5 +41,5 @@ All datasets were downloaded from **NYC Open Data** on December 7, 2026:
 ## Repository Structure
 - `README.md` — Project overview, key findings, methodology, and data caveats.
 - `data/` — Unaltered raw datasets downloaded from NYC Open Data.
-- `notebooks/` — Annotated Jupyter Notebook (`syringe_disposal_desert_analysis.ipynb`) containing all cleaning, spatial joins, and summary code.
+- `notebooks/` — Annotated Jupyter Notebook (`syringe_disposal.ipynb`) containing all cleaning, spatial joins, and summary code.
 - `output/` — Final cleaned CSV files (`parks_syringe_disposal_analysis.csv`, `top15_disposal_desert_parks.csv`, `borough_disposal_desert_summary.csv`, and `datawrapper_district_heatmap.csv`).
